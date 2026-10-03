@@ -148,7 +148,7 @@ def generate_body(is_xml=False):
     </h1>
 
     <p class='text-slate-600 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl mx-auto'>
-      Presensi cerdas berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, serta rekapitulasi otomatis berstandar Kemdikbud &amp; Kemenag.
+      Presensi cerdas berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, serta rekapitulasi otomatis berformat resmi siap cetak.
     </p>
 
     <!-- Key Metrics / Pillars -->
@@ -186,7 +186,7 @@ def generate_body(is_xml=False):
         </div>
         <div>
           <span class='font-heading font-bold text-xs text-slate-900 block'>Rekapitulasi Resmi</span>
-          <span class='text-[11px] text-slate-500'>Standar Dinas Terpadu</span>
+          <span class='text-[11px] text-slate-500'>Format Kop Resmi</span>
         </div>
       </div>
     </div>
@@ -268,12 +268,12 @@ def generate_body(is_xml=False):
           <div>
             <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>2. Rekapitulasi 3-in-1 &amp; Cetak Resmi</h3>
             <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Laporan kehadiran harian, matriks bulanan 1–31 hari, dan rekap semester siap cetak berstandar dinas pendidikan.
+              Laporan kehadiran harian, matriks bulanan 1–31 hari, dan rekap semester lengkap dengan kop surat resmi.
             </p>
           </div>
           <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-emerald-700 font-semibold'>
             <span><i class='fa-solid fa-table-cells mr-1'></i> Matriks 31 Hari</span>
-            <span><i class='fa-solid fa-print mr-1'></i> Format Kemdikbud</span>
+            <span><i class='fa-solid fa-print mr-1'></i> Format Kop Resmi</span>
           </div>
         </div>
       </div>
@@ -424,7 +424,7 @@ def generate_body(is_xml=False):
         </div>
         <h3 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Kop Laporan Resmi</h3>
         <p class='text-xs text-slate-600 leading-relaxed'>
-          Otomasi kop surat resmi dinas lengkap dengan kolom validasi pimpinan lembaga.
+          Otomasi kop surat resmi instansi lengkap dengan kolom validasi pimpinan lembaga.
         </p>
       </div>
 
@@ -814,7 +814,7 @@ def generate_body(is_xml=False):
           </div>
         </div>
         <p class='text-xs text-slate-400 max-w-md leading-relaxed mb-3'>
-          Sistem kehadiran peserta didik berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berstandar dinas pendidikan.
+          Sistem kehadiran peserta didik berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berformat resmi siap cetak.
         </p>
         <p class='text-[11px] text-slate-500 font-mono'>
           📍 WanDrone APP • Palembang, Indonesia
@@ -901,7 +901,7 @@ review_html_template = """<!DOCTYPE html>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>SISKEDIK — Sistem Kehadiran Peserta Didik</title>
-  <meta name="description" content="Sistem presensi cerdas sekolah berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berstandar dinas pendidikan.">
+  <meta name="description" content="Sistem presensi cerdas sekolah berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berformat resmi siap cetak.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -1097,12 +1097,12 @@ blogger_xml_template = """<?xml version="1.0" encoding="UTF-8" ?>
   <meta charset='UTF-8'/>
   <meta content='width=device-width, initial-scale=1.0, maximum-scale=5.0' name='viewport'/>
   <title><data:blog.pageTitle/></title>
-  <meta content='SISKEDIK - Sistem Kehadiran Peserta Didik by WanDrone APP. Sistem presensi cerdas sekolah dengan pengenalan wajah AI offline, notifikasi WhatsApp real-time ke orang tua, rekapitulasi matriks 1-31 hari ber-Kop resmi Kemdikbud/Kemenag.' name='description'/>
-  <meta content='siskedik, absensi wajah sekolah, aplikasi presensi siswa, wandrone app, absen whatsapp sekolah, rekap absensi kemdikbud' name='keywords'/>
+  <meta content='SISKEDIK - Sistem Kehadiran Peserta Didik by WanDrone APP. Sistem presensi cerdas sekolah dengan pengenalan wajah AI offline, notifikasi WhatsApp real-time ke orang tua, dan rekapitulasi matriks 1-31 hari berformat kop resmi.' name='description'/>
+  <meta content='siskedik, absensi wajah sekolah, aplikasi presensi siswa, wandrone app, absen whatsapp sekolah, rekap absensi resmi' name='keywords'/>
 
   <!-- Open Graph -->
   <meta content='SISKEDIK — Sistem Kehadiran Peserta Didik' property='og:title'/>
-  <meta content='Presensi Wajah AI Offline, Notifikasi WhatsApp Ortu, Portal WiFi Lokal, dan Rekapitulasi Kop Resmi Kemdikbud / Kemenag.' property='og:description'/>
+  <meta content='Presensi Wajah AI Offline, Notifikasi WhatsApp Ortu, Portal WiFi Lokal, dan Rekapitulasi Kop Surat Resmi Sekolah.' property='og:description'/>
   <meta content='website' property='og:type'/>
 
   <!-- Google Fonts -->
@@ -1505,11 +1505,11 @@ add_bullet("Portal Kelas: Guru dan wali kelas dapat melakukan presensi dan rekap
 add_bullet("Portal Siswa: Pengecekan riwayat kehadiran mandiri menggunakan NISN dan tanggal lahir.")
 add_bullet("Portal Guru: Akses administrasi dan profil tenaga pendidik.")
 
-add_heading_2("2.5. Rekapitulasi 3-in-1 & Cetak Standar Dinas")
+add_heading_2("2.5. Rekapitulasi 3-in-1 & Cetak Resmi")
 add_bullet("Rekap Harian: Rangkuman jam datang, pulang, dan status kehadiran lengkap.")
 add_bullet("Rekap Bulanan Matriks: Tabel kalender 1–31 hari dengan indikator kehadiran dan persentase otomatis.")
 add_bullet("Rekap Semester: Rangkuman evaluasi kehadiran satu semester penuh.")
-add_bullet("Format Cetak Resmi: Dilengkapi kop surat resmi Kemdikbud/Kemenag dan kolom tanda tangan pimpinan lembaga.")
+add_bullet("Format Cetak Resmi: Dilengkapi kop surat resmi instansi dan kolom tanda tangan pimpinan lembaga.")
 
 add_heading_2("2.6. Manajemen Data Master")
 add_bullet("Profil Lembaga: Pengaturan identitas resmi, penomoran Kepala Sekolah (NIP/NIK), dan logo instansi.")

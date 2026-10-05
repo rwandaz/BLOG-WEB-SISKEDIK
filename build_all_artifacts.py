@@ -15,6 +15,7 @@ print("[*] Loading optimized screenshots and converting to base64...")
 b64_imgs = {}
 files_map = {
     "dashboard": "02_dashboard_statistik.webp",
+    "storyboard": "siskedik_storyboard.webp",
 }
 
 for key, fname in files_map.items():
@@ -624,6 +625,13 @@ def generate_body(is_xml=False):
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
         Alur terpadu yang menghubungkan kehadiran di kelas dengan informasi orang tua secara tertib dan efisien.
       </p>
+    </div>
+
+    <!-- Storyboard Illustration Visual Card -->
+    <div class='mb-14 max-w-4xl mx-auto'>
+      <div class='rounded-3xl p-2.5 sm:p-3 bg-white border border-slate-200 shadow-xl overflow-hidden group hover:border-sky-300 transition-all'>
+        <img alt='Storyboard Alur Harian Aplikasi SISKEDIK' class='w-full h-auto rounded-2xl shadow-sm' src='{get_img("storyboard", "siskedik_storyboard.webp")}'/>
+      </div>
     </div>
 
     <!-- 5-Step Storyline Grid -->
@@ -1895,8 +1903,16 @@ add_bullet("Pencadangan arsip ZIP mandiri dan sistem lisensi resmi terikat peran
 # Section 4: Alur Pagi
 add_heading_1("4. Alur Pagi di Sekolah (Workflow)")
 add_paragraph("Alur harian SISKEDIK beroperasi secara terpadu:")
-add_bullet("Pukul 06:45 WIB: Siswa tiba di ruang kelas dan berdiri sejenak di depan kamera portal kelas.")
-add_bullet("Pukul 06:45:01 WIB: Speaker kelas menyapa: 'Selamat pagi Ahmad Fauzi! Kehadiran tercatat.'")
+
+storyboard_path = opt_dir / "siskedik_storyboard.jpg"
+if storyboard_path.exists():
+    doc.add_picture(str(storyboard_path), width=Inches(6.2))
+    p_img = doc.paragraphs[-1]
+    p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    doc.add_paragraph().paragraph_format.space_after = Pt(4)
+
+add_bullet("Pukul 06:45 WIB: Siswa tiba di ruang kelas dan melakukan presensi via webcam laptop atau smartphone di portal kelas.")
+add_bullet("Pukul 06:45:01 WIB: Speaker kelas memutar audio: 'Selamat pagi Ahmad Fauzi! Kehadiran tercatat.'")
 add_bullet("Pukul 06:45:03 WIB: Ponsel orang tua menerima notifikasi WhatsApp resmi: 'Ahmad telah hadir di kelas pukul 06:45 WIB.'")
 add_bullet("Pukul 07:00 WIB: Guru membuka peramban ponsel, melihat seluruh siswa telah hadir lengkap tanpa lembaran kertas, dan langsung memulai pembelajaran.")
 add_bullet("Akhir Semester: Matriks kalender kehadiran terakumulasi otomatis dan langsung dicetak ber-kop resmi tanpa lembur.")

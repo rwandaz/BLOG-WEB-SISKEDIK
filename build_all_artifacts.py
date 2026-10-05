@@ -633,11 +633,11 @@ def generate_body(is_xml=False):
     <!-- 4-Step Ghibli Illustrated Storyboard Grid (Tanpa Gambar Dobel) -->
     <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6'>
       
-      <!-- Step 1: Presensi HP di Tripod -->
+      <!-- Step 1: Presensi Siswa SMA di Portal Kelas -->
       <div class='light-card rounded-3xl p-4 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-sky-300 hover:shadow-lg transition-all'>
         <div>
           <div class='rounded-2xl overflow-hidden mb-4 border border-slate-200 relative group-hover:scale-[1.02] transition-transform duration-300 bg-slate-100'>
-            <img alt='Sesi Scan Wajah Siswa SMA via HP Tripod' class='w-full aspect-video object-cover' src='{get_img("ghibli_1", "ghibli_panel_1.webp")}'/>
+            <img alt='Sesi Scan Wajah Siswa SMA di Portal Kelas' class='w-full aspect-video object-cover' src='{get_img("ghibli_1", "ghibli_panel_1.webp")}'/>
             <span class='absolute top-3 left-3 w-7 h-7 rounded-xl bg-sky-600 text-white font-bold text-xs flex items-center justify-center shadow-md'>
               1
             </span>
@@ -646,10 +646,10 @@ def generate_body(is_xml=False):
             </span>
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-1.5'>
-            1. Presensi via HP Tripod
+            1. Presensi di Portal Kelas
           </h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Guru memasang smartphone pada tripod meja kelas. Siswa SMA berdiri sejenak di depan kamera; wajah terverifikasi cepat dan higienis tanpa sentuhan.
+            Guru menyiapkan perangkat smartphone portal kelas di meja depan. Siswa SMA berdiri sejenak di depan kamera; wajah terverifikasi cepat dan higienis tanpa sentuhan.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[11px] font-semibold text-sky-700 flex items-center gap-1.5'>
@@ -1908,7 +1908,7 @@ if storyboard_path.exists():
     p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
-add_bullet("Langkah 1 (06:45 WIB - Presensi via HP Tripod): Guru menyiapkan smartphone di atas tripod meja kelas. Siswa SMA berdiri sejenak di depan kamera HP untuk presensi wajah cepat tanpa sentuhan.")
+add_bullet("Langkah 1 (06:45 WIB - Presensi di Portal Kelas): Guru menyiapkan perangkat smartphone portal kelas di meja depan. Siswa SMA berdiri sejenak di depan kamera untuk presensi wajah cepat tanpa sentuhan.")
 add_bullet("Langkah 2 (+1 Detik - Tercatat Otomatis di Aplikasi & Notifikasi Suara): Kehadiran siswa langsung tercatat otomatis di aplikasi sekolah (database lokal) secara real-time, disertai notifikasi suara konfirmasi: 'Absensi Berhasil!'.")
 add_bullet("Langkah 3 (+3 Detik - Notifikasi WhatsApp ke Orang Tua): WhatsApp Gateway sekolah secara otomatis mengirim konfirmasi ke ponsel orang tua di rumah: 'Anak Anda telah hadir di kelas pukul 06.45.' Orang tua merasa tenang.")
 add_bullet("Langkah 4 (07:00 WIB & Akhir Periode - Rekap Otomatis & Guru Mengajar): Guru berseragam batik dinas mengajar siswa SMA dengan nyaman dan memantau kehadiran rombel lewat tablet/HP tanpa buku kertas. Rekapitulasi bulanan dan semester siap dicetak 1-klik ber-kop resmi.")

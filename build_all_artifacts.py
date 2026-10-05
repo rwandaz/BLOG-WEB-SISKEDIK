@@ -66,10 +66,10 @@ def generate_body(is_xml=False):
 
       <!-- Desktop Navigation Links -->
       <nav class='hidden lg:flex items-center gap-7 font-medium text-sm text-slate-600'>
-        <a class='hover:text-sky-600 transition-colors' href='#masalah'>Kenyataan Sekolah</a>
-        <a class='hover:text-sky-600 transition-colors' href='#fitur'>Fitur Unggulan</a>
-        <a class='hover:text-sky-600 transition-colors' href='#kisah'>Alur Pagi</a>
-        <a class='hover:text-sky-600 transition-colors' href='#perbandingan'>Sebelum vs Sesudah</a>
+        <a class='hover:text-sky-600 transition-colors' href='#masalah'>Masalah</a>
+        <a class='hover:text-sky-600 transition-colors' href='#fitur'>Fitur</a>
+        <a class='hover:text-sky-600 transition-colors' href='#kisah'>Alur Kerja</a>
+        <a class='hover:text-sky-600 transition-colors' href='#perbandingan'>Perbandingan</a>
         <a class='hover:text-sky-600 transition-colors' href='#manfaat'>Manfaat</a>
         <a class='hover:text-sky-600 transition-colors' href='#unduh'>Unduh</a>
         <a class='hover:text-sky-600 transition-colors' href='#faq'>FAQ</a>
@@ -83,7 +83,7 @@ def generate_body(is_xml=False):
         </a>
         <a class='inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all active:scale-95' href='{wa_order_url}' target='_blank'>
           <i class='fa-brands fa-whatsapp text-base'></i>
-          <span>Konsultasi WA</span>
+          <span>Hubungi Kami</span>
         </a>
       </div>
 
@@ -98,21 +98,21 @@ def generate_body(is_xml=False):
 
   <!-- Mobile Drawer Menu -->
   <div class='hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl' id='mobile-menu'>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#masalah'>Kenyataan Sekolah</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#fitur'>Fitur Unggulan</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#kisah'>Alur Pagi</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#perbandingan'>Sebelum vs Sesudah</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#masalah'>Masalah</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#fitur'>Fitur</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#kisah'>Alur Kerja</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#perbandingan'>Perbandingan</a>
     <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#manfaat'>Manfaat</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#unduh'>Unduh Aplikasi</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#unduh'>Unduh</a>
     <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#faq'>FAQ</a>
     <div class='pt-2 space-y-2'>
       <a class='w-full py-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-semibold text-sm text-center flex items-center justify-center gap-2 border border-slate-300' href='{DOWNLOAD_URL}' target='_blank'>
         <i class='fa-brands fa-google-drive text-amber-500 text-base'></i>
-        <span>Unduh Aplikasi</span>
+        <span>Unduh</span>
       </a>
       <a class='w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm text-center flex items-center justify-center gap-2 shadow-md shadow-emerald-600/20' href='{wa_order_url}' target='_blank'>
         <i class='fa-brands fa-whatsapp text-lg'></i>
-        <span>Konsultasi Pemesanan WA</span>
+        <span>Hubungi Kami</span>
       </a>
     </div>
   </div>
@@ -149,11 +149,11 @@ def generate_body(is_xml=False):
     <div class='flex flex-col sm:flex-row items-center justify-center gap-4 mb-12'>
       <a class='w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base shadow-xl shadow-emerald-600/30 hover:shadow-2xl hover:-translate-y-0.5 transition-all flex items-center justify-center gap-3 active:scale-95' href='{wa_order_url}' target='_blank'>
         <i class='fa-brands fa-whatsapp text-xl'></i>
-        <span>Konsultasi Pemesanan via WhatsApp</span>
+        <span>Hubungi Kami</span>
       </a>
       <a class='w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm sm:text-base border border-slate-300 shadow-sm hover:shadow transition-all flex items-center justify-center gap-2.5 active:scale-95' href='{DOWNLOAD_URL}' target='_blank'>
         <i class='fa-brands fa-google-drive text-amber-500 text-xl'></i>
-        <span>Unduh Installer Aplikasi</span>
+        <span>Unduh</span>
       </a>
     </div>
 
@@ -980,10 +980,10 @@ def generate_body(is_xml=False):
       <div class='text-center max-w-xl mx-auto mb-8'>
         <div class='inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-mono uppercase tracking-wider mb-2.5'>
           <i class='fa-brands fa-google-drive'></i>
-          <span>Unduh Aplikasi</span>
+          <span>Unduh</span>
         </div>
         <h2 class='font-heading text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mb-2.5'>
-          Unduh Installer SISKEDIK
+          Unduh SISKEDIK
         </h2>
         <p class='text-slate-600 text-xs sm:text-sm leading-relaxed'>
           Paket instalasi resmi untuk sistem operasi Windows (64-bit).
@@ -1008,7 +1008,7 @@ def generate_body(is_xml=False):
           </div>
           <a class='w-full sm:w-auto px-6 py-3 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold text-xs sm:text-sm shadow-md shadow-sky-600/20 hover:shadow transition-all flex items-center justify-center gap-2 active:scale-95 shrink-0' href='{DOWNLOAD_URL}' target='_blank'>
             <i class='fa-solid fa-download'></i>
-            <span>Unduh Aplikasi</span>
+            <span>Unduh</span>
           </a>
         </div>
       </div>
@@ -1100,7 +1100,7 @@ def generate_body(is_xml=False):
 
         <button class='w-full py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm shadow-md shadow-emerald-600/20 hover:shadow transition-all flex items-center justify-center gap-2 active:scale-95' type='submit'>
           <i class='fa-brands fa-whatsapp text-lg'></i>
-          <span>Kirim via WhatsApp</span>
+          <span>Kirim Pesan</span>
         </button>
       </form>
     </div>
@@ -1201,12 +1201,12 @@ def generate_body(is_xml=False):
       <div>
         <h4 class='font-heading font-bold text-xs text-white mb-3.5 uppercase tracking-wider'>Navigasi</h4>
         <ul class='space-y-2 text-xs text-slate-400'>
-          <li><a class='hover:text-sky-400 transition-colors' href='#masalah'>Kenyataan Sekolah</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='#fitur'>Fitur Unggulan</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='#kisah'>Alur Pagi</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='#perbandingan'>Sebelum vs Sesudah</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#masalah'>Masalah</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#fitur'>Fitur</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#kisah'>Alur Kerja</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#perbandingan'>Perbandingan</a></li>
           <li><a class='hover:text-sky-400 transition-colors' href='#manfaat'>Manfaat</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='{DOWNLOAD_URL}' target='_blank'>Unduh Aplikasi</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='{DOWNLOAD_URL}' target='_blank'>Unduh</a></li>
         </ul>
       </div>
 

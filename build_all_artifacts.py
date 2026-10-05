@@ -637,7 +637,7 @@ def generate_body(is_xml=False):
       <div class='light-card rounded-3xl p-4 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-sky-300 hover:shadow-lg transition-all'>
         <div>
           <div class='rounded-2xl overflow-hidden mb-4 border border-slate-200 relative group-hover:scale-[1.02] transition-transform duration-300 bg-slate-100'>
-            <img alt='Sesi Scan Wajah via HP Tripod' class='w-full h-44 object-cover' src='{get_img("ghibli_1", "ghibli_panel_1.webp")}'/>
+            <img alt='Sesi Scan Wajah Siswa SMA via HP Tripod' class='w-full aspect-video object-cover' src='{get_img("ghibli_1", "ghibli_panel_1.webp")}'/>
             <span class='absolute top-3 left-3 w-7 h-7 rounded-xl bg-sky-600 text-white font-bold text-xs flex items-center justify-center shadow-md'>
               1
             </span>
@@ -649,7 +649,7 @@ def generate_body(is_xml=False):
             1. Presensi via HP Tripod
           </h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Guru memasang smartphone di atas tripod meja kelas. Siswa berdiri sejenak di depan kamera; wajah terverifikasi cepat dan higienis tanpa sentuhan.
+            Guru memasang smartphone pada tripod meja kelas. Siswa SMA berdiri sejenak di depan kamera; wajah terverifikasi cepat dan higienis tanpa sentuhan.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[11px] font-semibold text-sky-700 flex items-center gap-1.5'>
@@ -661,7 +661,7 @@ def generate_body(is_xml=False):
       <div class='light-card rounded-3xl p-4 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-emerald-300 hover:shadow-lg transition-all'>
         <div>
           <div class='rounded-2xl overflow-hidden mb-4 border border-slate-200 relative group-hover:scale-[1.02] transition-transform duration-300 bg-slate-100'>
-            <img alt='Absen Tercatat Otomatis dan Notifikasi Suara' class='w-full h-44 object-cover' src='{get_img("ghibli_2", "ghibli_panel_2.webp")}'/>
+            <img alt='Absen Tercatat Otomatis di Aplikasi Sekolah' class='w-full aspect-video object-cover' src='{get_img("ghibli_2", "ghibli_panel_2.webp")}'/>
             <span class='absolute top-3 left-3 w-7 h-7 rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shadow-md'>
               2
             </span>
@@ -673,7 +673,7 @@ def generate_body(is_xml=False):
             2. Tercatat Otomatis di Aplikasi
           </h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Absen langsung <b>tercatat otomatis di aplikasi sekolah</b> secara real-time. Speaker memutar sapaan audio konfirmasi: <i>"Absensi Berhasil!"</i>.
+            Kehadiran langsung <b>tercatat otomatis di aplikasi sekolah</b> secara real-time. Speaker meja memutar konfirmasi suara: <i>"Absensi Berhasil!"</i>.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[11px] font-semibold text-emerald-700 flex items-center gap-1.5'>
@@ -685,7 +685,7 @@ def generate_body(is_xml=False):
       <div class='light-card rounded-3xl p-4 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-teal-300 hover:shadow-lg transition-all'>
         <div>
           <div class='rounded-2xl overflow-hidden mb-4 border border-slate-200 relative group-hover:scale-[1.02] transition-transform duration-300 bg-slate-100'>
-            <img alt='Notifikasi WhatsApp Orang Tua' class='w-full h-44 object-cover' src='{get_img("ghibli_3", "ghibli_panel_3.webp")}'/>
+            <img alt='Notifikasi WhatsApp Orang Tua di Rumah' class='w-full aspect-video object-cover' src='{get_img("ghibli_3", "ghibli_panel_3.webp")}'/>
             <span class='absolute top-3 left-3 w-7 h-7 rounded-xl bg-teal-600 text-white font-bold text-xs flex items-center justify-center shadow-md'>
               3
             </span>
@@ -697,7 +697,7 @@ def generate_body(is_xml=False):
             3. Kabar WhatsApp ke Orang Tua
           </h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Ponsel orang tua di rumah bergetar menerima notifikasi WhatsApp resmi: <i>"Anak Anda telah hadir di kelas pukul 06.45."</i> Hati orang tua tenang.
+            Ponsel orang tua di rumah bergetar menerima notifikasi WhatsApp resmi: <i>"Anak Anda telah hadir di kelas pukul 06.45."</i> Memberikan rasa tenang.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[11px] font-semibold text-teal-700 flex items-center gap-1.5'>
@@ -709,7 +709,7 @@ def generate_body(is_xml=False):
       <div class='light-card rounded-3xl p-4 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-purple-300 hover:shadow-lg transition-all'>
         <div>
           <div class='rounded-2xl overflow-hidden mb-4 border border-slate-200 relative group-hover:scale-[1.02] transition-transform duration-300 bg-slate-100'>
-            <img alt='Rekap Absensi Otomatis oleh Guru' class='w-full h-44 object-cover' src='{get_img("ghibli_4", "ghibli_panel_4.webp")}'/>
+            <img alt='Guru Mengajar Siswa SMA dan Rekap Otomatis' class='w-full aspect-video object-cover' src='{get_img("ghibli_4", "ghibli_panel_4.webp")}'/>
             <span class='absolute top-3 left-3 w-7 h-7 rounded-xl bg-purple-600 text-white font-bold text-xs flex items-center justify-center shadow-md'>
               4
             </span>
@@ -721,7 +721,7 @@ def generate_body(is_xml=False):
             4. Guru Mengajar &amp; Rekap Beres
           </h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Guru melihat seluruh rombel hadir lengkap via tablet/HP tanpa absen kertas, langsung fokus mengajar. Matriks rekapitulasi bulanan siap dicetak ber-kop resmi.
+            Guru melihat rombel hadir lengkap via tablet/HP tanpa absen kertas, langsung fokus mengajar. Matriks rekapitulasi bulanan siap dicetak ber-kop resmi.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[11px] font-semibold text-purple-700 flex items-center gap-1.5'>
@@ -1908,10 +1908,10 @@ if storyboard_path.exists():
     p_img.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
-add_bullet("Langkah 1 (06:45 WIB - Presensi via HP Tripod): Guru menyiapkan smartphone di atas tripod meja kelas. Siswa berdiri sejenak di depan kamera HP untuk presensi wajah cepat tanpa sentuhan.")
+add_bullet("Langkah 1 (06:45 WIB - Presensi via HP Tripod): Guru menyiapkan smartphone di atas tripod meja kelas. Siswa SMA berdiri sejenak di depan kamera HP untuk presensi wajah cepat tanpa sentuhan.")
 add_bullet("Langkah 2 (+1 Detik - Tercatat Otomatis di Aplikasi & Notifikasi Suara): Kehadiran siswa langsung tercatat otomatis di aplikasi sekolah (database lokal) secara real-time, disertai notifikasi suara konfirmasi: 'Absensi Berhasil!'.")
-add_bullet("Langkah 3 (+3 Detik - Notifikasi WhatsApp ke Orang Tua): WhatsApp Gateway sekolah secara otomatis mengirim konfirmasi ke ponsel orang tua: 'Anak Anda telah hadir di kelas pukul 06.45.' Orang tua merasa tenang.")
-add_bullet("Langkah 4 (07:00 WIB & Akhir Periode - Rekap Otomatis & Guru Mengajar): Guru memantau kehadiran rombel lewat tablet/HP dan fokus mengajar tanpa buku kertas. Rekapitulasi bulanan dan semester siap dicetak 1-klik ber-kop resmi.")
+add_bullet("Langkah 3 (+3 Detik - Notifikasi WhatsApp ke Orang Tua): WhatsApp Gateway sekolah secara otomatis mengirim konfirmasi ke ponsel orang tua di rumah: 'Anak Anda telah hadir di kelas pukul 06.45.' Orang tua merasa tenang.")
+add_bullet("Langkah 4 (07:00 WIB & Akhir Periode - Rekap Otomatis & Guru Mengajar): Guru berseragam batik dinas mengajar siswa SMA dengan nyaman dan memantau kehadiran rombel lewat tablet/HP tanpa buku kertas. Rekapitulasi bulanan dan semester siap dicetak 1-klik ber-kop resmi.")
 
 # Section 5: Perbandingan
 add_heading_1("5. Perbandingan Nyata Sebelum vs Sesudah SISKEDIK")

@@ -15,19 +15,6 @@ print("[*] Loading optimized screenshots and converting to base64...")
 b64_imgs = {}
 files_map = {
     "dashboard": "02_dashboard_statistik.webp",
-    "presensi_wajah": "03_presensi_wajah_ai.webp",
-    "rekapitulasi": "04_rekapitulasi_terpadu.webp",
-    "portal_jaringan": "05_portal_jaringan_wifi.webp",
-    "whatsapp": "06_whatsapp_gateway.webp",
-    "peserta_didik": "07_peserta_didik.webp",
-    "guru": "08_data_guru.webp",
-    "sekolah": "09_identitas_sekolah_kop.webp",
-    "face_reg": "10_registrasi_wajah.webp",
-    "presensi_manual": "11_presensi_manual.webp",
-    "kelas": "12_manajemen_kelas.webp",
-    "portal_mobile": "13_portal_mobile_menu.webp",
-    "portal_siswa": "14_portal_siswa_mobile.webp",
-    "login": "01_login_administrator.webp",
 }
 
 for key, fname in files_map.items():
@@ -47,7 +34,7 @@ WHATSAPP_DISPLAY = "0851-7500-9498"
 BLOG_URL = "https://siskedik.blogspot.com"
 REF_BLOG_URL = "https://wandroneplg.blogspot.com"
 
-# Build Core Body HTML (Professional & Concise)
+# Build Core Body HTML (Emotional, High-Converting & Illustrative)
 def generate_body(is_xml=False):
     amp = "&amp;" if is_xml else "&"
     wa_order_url = f"https://api.whatsapp.com/send?phone={WHATSAPP_NUMBER}{amp}text=Halo%20WanDrone%20APP%2C%20saya%20ingin%20konsultasi%20pemesanan%20Aplikasi%20SISKEDIK%20untuk%20sekolah%20kami."
@@ -78,11 +65,12 @@ def generate_body(is_xml=False):
       </a>
 
       <!-- Desktop Navigation Links -->
-      <nav class='hidden lg:flex items-center gap-8 font-medium text-sm text-slate-600'>
-        <a class='hover:text-sky-600 transition-colors' href='#showcase'>Antarmuka</a>
-        <a class='hover:text-sky-600 transition-colors' href='#cara-kerja'>Alur Kerja</a>
-        <a class='hover:text-sky-600 transition-colors' href='#kemudahan'>Kemudahan</a>
-        <a class='hover:text-sky-600 transition-colors' href='#jenjang'>Jenjang</a>
+      <nav class='hidden lg:flex items-center gap-7 font-medium text-sm text-slate-600'>
+        <a class='hover:text-sky-600 transition-colors' href='#masalah'>Kenyataan Sekolah</a>
+        <a class='hover:text-sky-600 transition-colors' href='#fitur'>Fitur Unggulan</a>
+        <a class='hover:text-sky-600 transition-colors' href='#kisah'>Alur Pagi</a>
+        <a class='hover:text-sky-600 transition-colors' href='#perbandingan'>Sebelum vs Sesudah</a>
+        <a class='hover:text-sky-600 transition-colors' href='#manfaat'>Manfaat</a>
         <a class='hover:text-sky-600 transition-colors' href='#unduh'>Unduh</a>
         <a class='hover:text-sky-600 transition-colors' href='#faq'>FAQ</a>
       </nav>
@@ -95,7 +83,7 @@ def generate_body(is_xml=False):
         </a>
         <a class='inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all active:scale-95' href='{wa_order_url}' target='_blank'>
           <i class='fa-brands fa-whatsapp text-base'></i>
-          <span>Hubungi Kami</span>
+          <span>Konsultasi WA</span>
         </a>
       </div>
 
@@ -110,10 +98,11 @@ def generate_body(is_xml=False):
 
   <!-- Mobile Drawer Menu -->
   <div class='hidden lg:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-2 shadow-xl' id='mobile-menu'>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#showcase'>Antarmuka</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#cara-kerja'>Alur Kerja</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#kemudahan'>Kemudahan</a>
-    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#jenjang'>Jenjang Pendidikan</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#masalah'>Kenyataan Sekolah</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#fitur'>Fitur Unggulan</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#kisah'>Alur Pagi</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#perbandingan'>Sebelum vs Sesudah</a>
+    <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#manfaat'>Manfaat</a>
     <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#unduh'>Unduh Aplikasi</a>
     <a class='mobile-nav-link block py-2.5 px-3 rounded-lg font-semibold text-slate-800 hover:bg-sky-50 hover:text-sky-600' href='#faq'>FAQ</a>
     <div class='pt-2 space-y-2'>
@@ -123,781 +112,808 @@ def generate_body(is_xml=False):
       </a>
       <a class='w-full py-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm text-center flex items-center justify-center gap-2 shadow-md shadow-emerald-600/20' href='{wa_order_url}' target='_blank'>
         <i class='fa-brands fa-whatsapp text-lg'></i>
-        <span>Hubungi Kami</span>
+        <span>Konsultasi Pemesanan WA</span>
       </a>
     </div>
   </div>
 </header>
 
-<!-- HERO SECTION -->
-<section class='pt-28 sm:pt-36 pb-16 sm:pb-24 relative overflow-hidden bg-gradient-to-b from-sky-50/60 via-white to-slate-50'>
-  <div class='absolute top-10 left-1/2 -translate-x-1/2 w-[650px] h-[350px] bg-sky-200/30 rounded-full blur-3xl -z-10 pointer-events-none'></div>
-  <div class='absolute top-40 right-10 w-[300px] h-[300px] bg-cyan-100/40 rounded-full blur-3xl -z-10 pointer-events-none'></div>
+<!-- HERO SECTION (THE BIG EMOTIONAL HOOK) -->
+<section class='pt-28 sm:pt-36 pb-16 sm:pb-24 relative overflow-hidden bg-gradient-to-b from-sky-50/70 via-white to-slate-50'>
+  <div class='absolute top-10 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-sky-200/40 rounded-full blur-3xl -z-10 pointer-events-none'></div>
+  <div class='absolute top-48 right-10 w-[350px] h-[350px] bg-emerald-100/40 rounded-full blur-3xl -z-10 pointer-events-none'></div>
   
   <div class='max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center'>
-    <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100/80 border border-sky-200 text-sky-900 text-xs font-semibold mb-5 shadow-sm'>
-      <span class='w-2 h-2 rounded-full bg-emerald-500 animate-pulse'></span>
-      <span>Sistem Presensi AI &amp; Jaringan Lokal Mandiri</span>
+    
+    <!-- Emotional Hook Badge -->
+    <div class='inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/95 border border-sky-200 shadow-sm text-sky-900 text-xs sm:text-sm font-semibold mb-6'>
+      <span class='w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse'></span>
+      <span>Bebaskan Guru dari Beban Absen Manual • Hadirkan Ketenangan untuk Orang Tua</span>
     </div>
 
-    <h1 class='font-heading text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.15] mb-5'>
-      SISKEDIK <br class='hidden sm:block'/>
-      <span class='text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-cyan-600 to-teal-500'>
-        Sistem Kehadiran Peserta Didik
+    <!-- Main Emotional Headline -->
+    <h1 class='font-heading text-3xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight leading-[1.15] mb-6'>
+      Waktu Mengajar Guru Terjaga, <br class='hidden sm:block'/>
+      <span class='text-transparent bg-clip-text bg-gradient-to-r from-sky-600 via-cyan-600 to-emerald-600'>
+        Hati Orang Tua Tenang Setiap Pagi
       </span>
     </h1>
 
-    <p class='text-slate-600 text-base sm:text-lg leading-relaxed mb-8 max-w-2xl mx-auto'>
-      Presensi cerdas berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, serta rekapitulasi otomatis berformat resmi siap cetak.
+    <!-- Sub-hook Narrative -->
+    <p class='text-slate-600 text-base sm:text-lg leading-relaxed mb-8 max-w-3xl mx-auto'>
+      Saat siswa melangkah masuk ke kelas, wajahnya terverifikasi dalam sekejap. Detik itu juga, notifikasi WhatsApp tiba di ponsel ayah dan ibu: <i>"Putra Anda telah tiba di kelas dengan selamat."</i> 
+      Tanpa internet sekolah yang rewel. Tanpa biaya sewa bulanan. <b>100% mandiri di komputer sekolah Anda.</b>
     </p>
 
-    <!-- Key Metrics / Pillars -->
-    <div class='grid grid-cols-2 sm:grid-cols-4 gap-3 mb-10 max-w-3xl mx-auto text-left'>
-      <div class='p-3.5 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-3'>
-        <div class='w-8 h-8 rounded-lg bg-sky-100 text-sky-600 flex items-center justify-center shrink-0'>
-          <i class='fa-solid fa-camera text-sm'></i>
-        </div>
-        <div>
-          <span class='font-heading font-bold text-xs text-slate-900 block'>Face Recognition AI</span>
-          <span class='text-[11px] text-slate-500'>Akurasi Tinggi &amp; Offline</span>
-        </div>
-      </div>
-      <div class='p-3.5 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-3'>
-        <div class='w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 flex items-center justify-center shrink-0'>
-          <i class='fa-brands fa-whatsapp text-base'></i>
-        </div>
-        <div>
-          <span class='font-heading font-bold text-xs text-slate-900 block'>WhatsApp Gateway</span>
-          <span class='text-[11px] text-slate-500'>Notifikasi Instan ke Wali</span>
-        </div>
-      </div>
-      <div class='p-3.5 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-3'>
-        <div class='w-8 h-8 rounded-lg bg-cyan-100 text-cyan-600 flex items-center justify-center shrink-0'>
-          <i class='fa-solid fa-wifi text-sm'></i>
-        </div>
-        <div>
-          <span class='font-heading font-bold text-xs text-slate-900 block'>Portal Lokal WiFi</span>
-          <span class='text-[11px] text-slate-500'>Akses Multi-Perangkat</span>
-        </div>
-      </div>
-      <div class='p-3.5 rounded-2xl bg-white border border-slate-200 shadow-sm flex items-start gap-3'>
-        <div class='w-8 h-8 rounded-lg bg-indigo-100 text-indigo-600 flex items-center justify-center shrink-0'>
-          <i class='fa-solid fa-file-invoice text-sm'></i>
-        </div>
-        <div>
-          <span class='font-heading font-bold text-xs text-slate-900 block'>Rekapitulasi Resmi</span>
-          <span class='text-[11px] text-slate-500'>Format Kop Resmi</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- CTA Buttons -->
-    <div class='flex flex-col sm:flex-row items-center justify-center gap-3.5 mb-12'>
-      <a class='w-full sm:w-auto px-7 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-sm sm:text-base shadow-md shadow-emerald-600/20 hover:shadow-lg transition-all flex items-center justify-center gap-2.5 active:scale-95' href='{wa_order_url}' target='_blank'>
-        <i class='fa-brands fa-whatsapp text-lg'></i>
-        <span>Hubungi Kami</span>
+    <!-- Primary CTAs -->
+    <div class='flex flex-col sm:flex-row items-center justify-center gap-4 mb-12'>
+      <a class='w-full sm:w-auto px-8 py-4 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm sm:text-base shadow-xl shadow-emerald-600/30 hover:shadow-2xl hover:-translate-y-0.5 transition-all flex items-center justify-center gap-3 active:scale-95' href='{wa_order_url}' target='_blank'>
+        <i class='fa-brands fa-whatsapp text-xl'></i>
+        <span>Konsultasi Pemesanan via WhatsApp</span>
       </a>
-      <a class='w-full sm:w-auto px-7 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm sm:text-base border border-slate-300 shadow-sm hover:shadow transition-all flex items-center justify-center gap-2.5 active:scale-95' href='{DOWNLOAD_URL}' target='_blank'>
-        <i class='fa-brands fa-google-drive text-amber-500 text-lg'></i>
-        <span>Unduh Installer</span>
+      <a class='w-full sm:w-auto px-8 py-4 rounded-2xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-sm sm:text-base border border-slate-300 shadow-sm hover:shadow transition-all flex items-center justify-center gap-2.5 active:scale-95' href='{DOWNLOAD_URL}' target='_blank'>
+        <i class='fa-brands fa-google-drive text-amber-500 text-xl'></i>
+        <span>Unduh Installer Aplikasi</span>
       </a>
     </div>
 
-    <!-- Dashboard Preview -->
-    <div class='relative max-w-5xl mx-auto rounded-3xl p-2 sm:p-3 bg-gradient-to-b from-sky-200/50 to-slate-200/30 shadow-2xl border border-white/60'>
-      <div class='rounded-2xl overflow-hidden bg-slate-900 border border-slate-200/80 shadow-inner group'>
-        <img alt='Dashboard SISKEDIK' class='w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-500' src='{get_img("dashboard", "02_dashboard_statistik.webp")}'/>
+    <!-- 4 Key Value Pillars -->
+    <div class='grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-4xl mx-auto mb-14 text-left'>
+      <div class='p-3.5 rounded-2xl bg-white/90 border border-slate-200/90 shadow-sm flex items-center gap-3'>
+        <div class='w-9 h-9 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0'>
+          <i class='fa-brands fa-whatsapp text-lg'></i>
+        </div>
+        <div>
+          <span class='font-heading font-bold text-xs text-slate-900 block'>WhatsApp Otomatis</span>
+          <span class='text-[10px] text-slate-500'>Kabar Instan ke Wali</span>
+        </div>
       </div>
-      <div class='absolute -bottom-4 left-1/2 -translate-x-1/2 bg-white/95 backdrop-blur-md px-4 py-1.5 rounded-full border border-slate-200 text-[11px] font-mono text-slate-600 shadow-md flex items-center gap-2'>
-        <span class='w-2 h-2 rounded-full bg-emerald-500'></span>
-        <span>Dashboard Administrator SISKEDIK</span>
+      <div class='p-3.5 rounded-2xl bg-white/90 border border-slate-200/90 shadow-sm flex items-center gap-3'>
+        <div class='w-9 h-9 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center shrink-0'>
+          <i class='fa-solid fa-camera text-base'></i>
+        </div>
+        <div>
+          <span class='font-heading font-bold text-xs text-slate-900 block'>Wajah AI &lt; 1 Detik</span>
+          <span class='text-[10px] text-slate-500'>Sapaan Suara Personal</span>
+        </div>
+      </div>
+      <div class='p-3.5 rounded-2xl bg-white/90 border border-slate-200/90 shadow-sm flex items-center gap-3'>
+        <div class='w-9 h-9 rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center shrink-0'>
+          <i class='fa-solid fa-plane-slash text-base'></i>
+        </div>
+        <div>
+          <span class='font-heading font-bold text-xs text-slate-900 block'>100% Offline Lokal</span>
+          <span class='text-[10px] text-slate-500'>Bebas Gangguan Sinyal</span>
+        </div>
+      </div>
+      <div class='p-3.5 rounded-2xl bg-white/90 border border-slate-200/90 shadow-sm flex items-center gap-3'>
+        <div class='w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0'>
+          <i class='fa-solid fa-hand-holding-dollar text-base'></i>
+        </div>
+        <div>
+          <span class='font-heading font-bold text-xs text-slate-900 block'>Bebas Biaya Bulanan</span>
+          <span class='text-[10px] text-slate-500'>Milik Sekolah Selamanya</span>
+        </div>
       </div>
     </div>
-  </div>
-</section>
 
-<!-- SHOWCASE SECTION -->
-<section class='py-16 sm:py-20 bg-white border-y border-slate-200' id='showcase'>
-  <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-    <div class='text-center max-w-2xl mx-auto mb-12'>
-      <div class='inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-mono uppercase tracking-wider mb-2.5'>
-        <i class='fa-solid fa-display'></i>
-        <span>Antarmuka Sistem</span>
-      </div>
-      <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-3'>
-        Tampilan Nyata Aplikasi
-      </h2>
-      <p class='text-slate-600 text-xs sm:text-sm leading-relaxed'>
-        Desain profesional, bersih, dan intuitif untuk kebutuhan staf, guru, dan siswa.
-      </p>
-    </div>
-
-    <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6'>
-      
-      <!-- Card 1 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Presensi Wajah' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("presensi_wajah", "03_presensi_wajah_ai.webp")}'/>
-          <span class='absolute top-3 left-3 bg-sky-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            AI Face Recognition
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>1. Presensi Wajah Real-Time</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Deteksi wajah instan secara offline dengan respons audio alami dan verifikasi otomatis tanpa ketergantungan internet.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-sky-700 font-semibold'>
-            <span><i class='fa-solid fa-volume-high mr-1'></i> Audio Sapaan</span>
-            <span><i class='fa-solid fa-video mr-1'></i> Kamera Fleksibel</span>
-          </div>
+    <!-- Centerpiece Software Showcase with Floating Illustrative Badges -->
+    <div class='relative max-w-4xl mx-auto'>
+      <div class='rounded-3xl p-3 bg-gradient-to-b from-sky-300/40 via-slate-200/30 to-slate-300/40 shadow-2xl border border-white/80'>
+        <div class='rounded-2xl overflow-hidden bg-slate-900 border border-slate-700 shadow-inner group relative'>
+          <img alt='Dashboard SISKEDIK Real Application' class='w-full h-auto object-cover group-hover:scale-[1.01] transition-transform duration-500' src='{get_img("dashboard", "02_dashboard_statistik.webp")}'/>
+          <div class='absolute inset-0 bg-gradient-to-t from-slate-950/40 via-transparent to-transparent pointer-events-none'></div>
         </div>
       </div>
 
-      <!-- Card 2 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Rekapitulasi' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("rekapitulasi", "04_rekapitulasi_terpadu.webp")}'/>
-          <span class='absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            Rekap &amp; Matriks
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>2. Rekapitulasi 3-in-1 &amp; Cetak Resmi</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Laporan kehadiran harian, matriks bulanan 1–31 hari, dan rekap semester lengkap dengan kop surat resmi.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-emerald-700 font-semibold'>
-            <span><i class='fa-solid fa-table-cells mr-1'></i> Matriks 31 Hari</span>
-            <span><i class='fa-solid fa-print mr-1'></i> Format Kop Resmi</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 3 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Portal Jaringan' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("portal_jaringan", "05_portal_jaringan_wifi.webp")}'/>
-          <span class='absolute top-3 left-3 bg-cyan-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            Jaringan &amp; QR
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>3. Portal Jaringan &amp; Panduan Dual QR</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Manajemen jaringan lokal mandiri dengan poster A4 berisi QR Code WiFi dan link portal untuk kemudahan akses.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-cyan-700 font-semibold'>
-            <span><i class='fa-solid fa-qrcode mr-1'></i> Dual QR Code</span>
-            <span><i class='fa-solid fa-tower-broadcast mr-1'></i> Hotspot Mandiri</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 4 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='WhatsApp Gateway' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("whatsapp", "06_whatsapp_gateway.webp")}'/>
-          <span class='absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            WhatsApp Gateway
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>4. Integrasi WhatsApp Gateway</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Pengiriman notifikasi otomatis kehadiran siswa ke wali murid dengan sistem antrean dinamis yang aman.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-emerald-700 font-semibold'>
-            <span><i class='fa-solid fa-shield-halved mr-1'></i> Proteksi Antrean</span>
-            <span><i class='fa-solid fa-bullhorn mr-1'></i> Broadcast Masal</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 5 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Data Siswa' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("peserta_didik", "07_peserta_didik.webp")}'/>
-          <span class='absolute top-3 left-3 bg-amber-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            Sinkronisasi Data
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>5. Manajemen Data &amp; Integrasi Excel</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Pengelolaan data siswa dan tenaga pendidik dengan dukungan impor dan ekspor format lembar kerja Excel.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-amber-700 font-semibold'>
-            <span><i class='fa-solid fa-file-excel mr-1'></i> Format Excel</span>
-            <span><i class='fa-solid fa-users mr-1'></i> Multi-Rombel</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 6 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Portal Mobile' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("portal_mobile", "13_portal_mobile_menu.webp")}'/>
-          <span class='absolute top-3 left-3 bg-purple-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            Mobile Ready
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>6. Portal Mobile Guru &amp; Siswa</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Akses fleksibel melalui peramban ponsel pintar tanpa memerlukan instalasi aplikasi tambahan pada perangkat.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-purple-700 font-semibold'>
-            <span><i class='fa-solid fa-mobile mr-1'></i> Peramban Ponsel</span>
-            <span><i class='fa-solid fa-id-card mr-1'></i> Login NISN</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 7 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Registrasi Wajah Siswa' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("face_reg", "10_registrasi_wajah.webp")}'/>
-          <span class='absolute top-3 left-3 bg-teal-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            Biometrik Lokal
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>7. Perekaman Wajah Kilat</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Proses registrasi biometrik siswa hanya memakan waktu 3–5 detik per anak langsung di depan webcam kamera.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-teal-700 font-semibold'>
-            <span><i class='fa-solid fa-camera mr-1'></i> Sekali Perekaman</span>
-            <span><i class='fa-solid fa-lock mr-1'></i> Enkripsi Offline</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Card 8 -->
-      <div class='light-card rounded-2xl overflow-hidden flex flex-col'>
-        <div class='relative overflow-hidden bg-slate-100 border-b border-slate-100 aspect-video group'>
-          <img alt='Identitas Sekolah dan Kop Laporan' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("sekolah", "09_identitas_sekolah_kop.webp")}'/>
-          <span class='absolute top-3 left-3 bg-indigo-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-            Format Lembaga
-          </span>
-        </div>
-        <div class='p-5 flex-1 flex flex-col justify-between'>
-          <div>
-            <h3 class='font-heading font-bold text-base text-slate-900 mb-1.5'>8. Identitas &amp; Kop Surat Lembaga</h3>
-            <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-              Kustomisasi logo resmi, nama instansi, data Kepala Sekolah, dan kop surat yang otomatis tercantum di setiap lembar cetak.
-            </p>
-          </div>
-          <div class='pt-2.5 border-t border-slate-100 flex items-center justify-between text-[11px] text-indigo-700 font-semibold'>
-            <span><i class='fa-solid fa-building mr-1'></i> Logo Instansi</span>
-            <span><i class='fa-solid fa-signature mr-1'></i> Tanda Tangan Pimpinan</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ALUR KERJA APLIKASI SECTION -->
-<section class='py-16 sm:py-24 bg-white border-b border-slate-200' id='cara-kerja'>
-  <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
-    <div class='text-center max-w-3xl mx-auto mb-16'>
-      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100 text-sky-800 text-xs font-mono uppercase tracking-wider mb-3'>
-        <i class='fa-solid fa-diagram-project'></i>
-        <span>Alur Kerja Terpadu</span>
-      </div>
-      <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Alur Kerja Sistem SISKEDIK
-      </h2>
-      <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        Proses implementasi dan operasional harian yang terstruktur, praktis, dan mudah dijalankan oleh staf sekolah maupun guru tanpa keahlian teknis rumit.
-      </p>
-    </div>
-
-    <!-- Stepper Timeline Grid -->
-    <div class='grid grid-cols-1 md:grid-cols-5 gap-5 relative'>
-      
-      <!-- Step 1 -->
-      <div class='light-card p-6 rounded-2xl bg-white border border-slate-200 relative flex flex-col justify-between group hover:border-sky-400'>
-        <div class='mb-4'>
-          <div class='flex items-center justify-between mb-4'>
-            <div class='w-12 h-12 rounded-2xl bg-sky-600 text-white flex items-center justify-center text-xl font-bold shadow-md shadow-sky-600/30 group-hover:scale-110 transition-transform'>
-              1
-            </div>
-            <span class='text-[10px] font-mono font-bold text-sky-600 bg-sky-50 px-2 py-1 rounded-md border border-sky-100'>Tahap Awal</span>
-          </div>
-          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Setup &amp; Impor Excel</h3>
-          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-            Pasang aplikasi di komputer sekolah. Masukkan profil instansi, logo, jadwal presensi, dan impor data siswa serta guru via lembar kerja Excel dalam hitungan menit.
-          </p>
-        </div>
-        <div class='pt-3 border-t border-slate-100 text-[11px] text-sky-700 font-semibold flex items-center gap-1.5'>
-          <i class='fa-solid fa-file-excel'></i>
-          <span>Cepat &amp; Praktis</span>
-        </div>
-      </div>
-
-      <!-- Step 2 -->
-      <div class='light-card p-6 rounded-2xl bg-white border border-slate-200 relative flex flex-col justify-between group hover:border-cyan-400'>
-        <div class='mb-4'>
-          <div class='flex items-center justify-between mb-4'>
-            <div class='w-12 h-12 rounded-2xl bg-cyan-600 text-white flex items-center justify-center text-xl font-bold shadow-md shadow-cyan-600/30 group-hover:scale-110 transition-transform'>
-              2
-            </div>
-            <span class='text-[10px] font-mono font-bold text-cyan-600 bg-cyan-50 px-2 py-1 rounded-md border border-cyan-100'>Registrasi</span>
-          </div>
-          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Perekaman Wajah AI</h3>
-          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-            Siswa berdiri di depan webcam kamera. Sistem AI mendeteksi dan mengekstrak ciri wajah menjadi embedding numerik secara instan dan aman di komputer lokal.
-          </p>
-        </div>
-        <div class='pt-3 border-t border-slate-100 text-[11px] text-cyan-700 font-semibold flex items-center gap-1.5'>
-          <i class='fa-solid fa-camera'></i>
-          <span>Enkripsi Offline</span>
-        </div>
-      </div>
-
-      <!-- Step 3 -->
-      <div class='light-card p-6 rounded-2xl bg-white border border-slate-200 relative flex flex-col justify-between group hover:border-emerald-400'>
-        <div class='mb-4'>
-          <div class='flex items-center justify-between mb-4'>
-            <div class='w-12 h-12 rounded-2xl bg-emerald-600 text-white flex items-center justify-center text-xl font-bold shadow-md shadow-emerald-600/30 group-hover:scale-110 transition-transform'>
-              3
-            </div>
-            <span class='text-[10px] font-mono font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-md border border-emerald-100'>Presensi Harian</span>
-          </div>
-          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Scan Kilat di Kelas</h3>
-          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-            Saat siswa melakukan presensi di kelas melalui Portal Kelas, sistem memverifikasi wajah kurang dari 1 detik dan memutar sapaan audio konfirmasi otomatis.
-          </p>
-        </div>
-        <div class='pt-3 border-t border-slate-100 text-[11px] text-emerald-700 font-semibold flex items-center gap-1.5'>
-          <i class='fa-solid fa-volume-high'></i>
-          <span>Tanpa Sentuhan Fisik</span>
-        </div>
-      </div>
-
-      <!-- Step 4 -->
-      <div class='light-card p-6 rounded-2xl bg-white border border-slate-200 relative flex flex-col justify-between group hover:border-teal-400'>
-        <div class='mb-4'>
-          <div class='flex items-center justify-between mb-4'>
-            <div class='w-12 h-12 rounded-2xl bg-teal-600 text-white flex items-center justify-center text-xl font-bold shadow-md shadow-teal-600/30 group-hover:scale-110 transition-transform'>
-              4
-            </div>
-            <span class='text-[10px] font-mono font-bold text-teal-600 bg-teal-50 px-2 py-1 rounded-md border border-teal-100'>Otomasi WA</span>
-          </div>
-          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Notifikasi ke Wali</h3>
-          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-            WhatsApp Gateway otomatis mengirimkan pemberitahuan waktu hadir siswa ke ponsel orang tua dengan jeda antrean dinamis yang aman dari pemblokiran.
-          </p>
-        </div>
-        <div class='pt-3 border-t border-slate-100 text-[11px] text-teal-700 font-semibold flex items-center gap-1.5'>
+      <!-- Floating Badge 1: WA Notification on Top Right -->
+      <div class='hidden sm:flex absolute -top-5 -right-5 bg-white/95 backdrop-blur-md border border-emerald-200 p-3.5 rounded-2xl shadow-xl items-center gap-3 max-w-xs text-left'>
+        <div class='w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg shrink-0 shadow-md shadow-emerald-600/30'>
           <i class='fa-brands fa-whatsapp'></i>
-          <span>Orang Tua Tenang</span>
-        </div>
-      </div>
-
-      <!-- Step 5 -->
-      <div class='light-card p-6 rounded-2xl bg-white border border-slate-200 relative flex flex-col justify-between group hover:border-indigo-400'>
-        <div class='mb-4'>
-          <div class='flex items-center justify-between mb-4'>
-            <div class='w-12 h-12 rounded-2xl bg-indigo-600 text-white flex items-center justify-center text-xl font-bold shadow-md shadow-indigo-600/30 group-hover:scale-110 transition-transform'>
-              5
-            </div>
-            <span class='text-[10px] font-mono font-bold text-indigo-600 bg-indigo-50 px-2 py-1 rounded-md border border-indigo-100'>Laporan Resmi</span>
-          </div>
-          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Rekap &amp; Cetak 1-Klik</h3>
-          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-            Rekap harian, matriks 1–31 hari bulanan, dan evaluasi semester langsung tersaji rapi lengkap dengan kop surat resmi instansi dan tanda tangan pimpinan.
-          </p>
-        </div>
-        <div class='pt-3 border-t border-slate-100 text-[11px] text-indigo-700 font-semibold flex items-center gap-1.5'>
-          <i class='fa-solid fa-print'></i>
-          <span>Siap Validasi</span>
-        </div>
-      </div>
-
-    </div>
-
-    <!-- Workflow Banner Info -->
-    <div class='mt-10 p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-4'>
-      <div class='flex items-center gap-3.5 text-center sm:text-left'>
-        <div class='w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg shrink-0'>
-          <i class='fa-solid fa-lightbulb'></i>
         </div>
         <div>
-          <h4 class='font-heading font-bold text-sm text-slate-900'>Semua Terhubung Melalui Jaringan Lokal Tanpa Biaya Tambahan</h4>
-          <p class='text-xs text-slate-600'>Guru cukup membuka peramban ponsel untuk memantau kehadiran siswa di rombel masing-masing secara real-time.</p>
+          <span class='text-[11px] font-bold text-slate-900 block leading-tight'>Notifikasi Instan ke Wali</span>
+          <span class='text-[10px] text-emerald-700 font-mono'>✓✓ Ahmad hadir di kelas 06:45</span>
         </div>
       </div>
-      <a class='px-5 py-2.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-semibold text-xs shadow-sm transition-all whitespace-nowrap active:scale-95' href='#showcase'>
-        Lihat Antarmuka
-      </a>
+
+      <!-- Floating Badge 2: AI Face Scan Bottom Left -->
+      <div class='hidden sm:flex absolute -bottom-5 -left-5 bg-white/95 backdrop-blur-md border border-sky-200 p-3.5 rounded-2xl shadow-xl items-center gap-3 max-w-xs text-left'>
+        <div class='w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center text-lg shrink-0 shadow-md shadow-sky-600/30'>
+          <i class='fa-solid fa-camera'></i>
+        </div>
+        <div>
+          <span class='text-[11px] font-bold text-slate-900 block leading-tight'>Deteksi AI &lt; 1 Detik</span>
+          <span class='text-[10px] text-sky-700 font-mono'>Audio: "Selamat pagi Ahmad!"</span>
+        </div>
+      </div>
+
     </div>
 
-    <!-- SIMULASI ALUR NYATA: DARI KELAS HINGGA HP ORANG TUA -->
-    <div class='mt-16 pt-12 border-t border-slate-200'>
-      <div class='text-center max-w-2xl mx-auto mb-10'>
-        <span class='text-xs font-mono uppercase tracking-wider font-bold text-sky-600'>Simulasi Nyata di Sekolah</span>
-        <h3 class='font-heading text-xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2'>
-          Contoh Skenario: Dari Presensi di Kelas Hingga HP Orang Tua
-        </h3>
-        <p class='text-xs sm:text-sm text-slate-600 leading-relaxed'>
-          Lihat bagaimana sistem bekerja otomatis saat siswa melakukan presensi di kelas pada pagi hari.
-        </p>
-      </div>
-
-      <div class='grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch'>
-        
-        <!-- Step A: Scan Kamera -->
-        <div class='light-card rounded-2xl p-5 bg-white border border-slate-200 flex flex-col justify-between'>
-          <div>
-            <div class='flex items-center justify-between mb-3.5'>
-              <span class='px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 text-[11px] font-bold'>
-                1. Siswa Presensi via Portal Kelas
-              </span>
-              <span class='text-[11px] font-mono text-slate-400'>06:45:12 WIB</span>
-            </div>
-            
-            <!-- Real Screenshot Presensi Wajah di Kelas -->
-            <div class='rounded-xl overflow-hidden border border-slate-200 bg-slate-900 mb-3.5 shadow-sm group aspect-video'>
-              <img alt='Tampilan Asli Presensi Wajah di Kelas' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("presensi_wajah", "03_presensi_wajah_ai.webp")}'/>
-            </div>
-
-            <div class='p-2.5 rounded-xl bg-sky-50 border border-sky-100 flex items-center gap-2.5 text-xs text-sky-900'>
-              <i class='fa-solid fa-volume-high text-sky-600 text-base shrink-0'></i>
-              <span>Audio Speaker: <i>"Selamat pagi Ahmad Fauzi, kehadiran Anda telah tercatat."</i></span>
-            </div>
-          </div>
-          <p class='text-[11px] text-slate-500 mt-3 pt-2.5 border-t border-slate-100'>
-            Proses verifikasi wajah AI berlangsung kilat &lt; 1 detik tanpa menyentuh alat apapun.
-          </p>
-        </div>
-
-        <!-- Step B: Notifikasi WhatsApp -->
-        <div class='light-card rounded-2xl p-5 bg-white border border-slate-200 flex flex-col justify-between'>
-          <div>
-            <div class='flex items-center justify-between mb-3.5'>
-              <span class='px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-[11px] font-bold'>
-                2. Notifikasi Meluncur ke HP Orang Tua
-              </span>
-              <span class='text-[11px] font-mono text-emerald-600 font-semibold'>Instan &amp; Aman</span>
-            </div>
-
-            <!-- Real Screenshot WhatsApp Gateway -->
-            <div class='rounded-xl overflow-hidden border border-slate-200 bg-slate-900 mb-3.5 shadow-sm group aspect-video'>
-              <img alt='Tampilan Asli WhatsApp Gateway SISKEDIK' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("whatsapp", "06_whatsapp_gateway.webp")}'/>
-            </div>
-
-            <div class='p-2.5 rounded-xl bg-emerald-50 border border-emerald-100 text-xs text-emerald-900'>
-              <i class='fa-brands fa-whatsapp text-emerald-600 text-base shrink-0 mr-1'></i>
-              <span>Pesan Otomatis: <i>"Yth. Wali Murid dari Ahmad Fauzi, ananda telah HADIR di Kelas VIII-A pukul 06:45:12 WIB."</i></span>
-            </div>
-          </div>
-          <p class='text-[11px] text-slate-500 mt-3 pt-2.5 border-t border-slate-100'>
-            Pesan terkirim otomatis melalui gateway lokal sekolah dengan jeda dinamis anti-blokir.
-          </p>
-        </div>
-
-        <!-- Step C: Rekapitulasi Otomatis -->
-        <div class='light-card rounded-2xl p-5 bg-white border border-slate-200 flex flex-col justify-between'>
-          <div>
-            <div class='flex items-center justify-between mb-3.5'>
-              <span class='px-2.5 py-1 rounded-full bg-indigo-100 text-indigo-800 text-[11px] font-bold'>
-                3. Rekap Otomatis Siap Cetak
-              </span>
-              <span class='text-[11px] font-mono text-indigo-600 font-semibold'>Otomasi 100%</span>
-            </div>
-
-            <!-- Real Screenshot Rekapitulasi Matriks -->
-            <div class='rounded-xl overflow-hidden border border-slate-200 bg-slate-900 mb-3.5 shadow-sm group aspect-video'>
-              <img alt='Tampilan Asli Rekapitulasi Terpadu' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("rekapitulasi", "04_rekapitulasi_terpadu.webp")}'/>
-            </div>
-
-            <div class='p-2.5 rounded-xl bg-indigo-50 border border-indigo-100 text-xs text-indigo-900'>
-              <i class='fa-solid fa-file-signature text-indigo-600 mr-1'></i>
-              <span>Rekap harian, bulanan 1–31 hari, dan semester langsung siap dicetak ber-kop resmi.</span>
-            </div>
-          </div>
-          <p class='text-[11px] text-slate-500 mt-3 pt-2.5 border-t border-slate-100'>
-            Wali kelas dan staf Tata Usaha tidak perlu lagi menghitung manual saat pembagian rapor.
-          </p>
-        </div>
-
-      </div>
-    </div>
   </div>
 </section>
 
-<!-- KEMUDAHAN-KEMUDAHAN SECTION -->
-<section class='py-16 sm:py-24 bg-gradient-to-b from-slate-50 via-sky-50/30 to-white border-b border-slate-200' id='kemudahan'>
+<!-- SECTION 2: KENYATAAN SEKOLAH HARI INI (EMOTIONAL PAIN POINTS) -->
+<section class='py-16 sm:py-24 bg-white border-y border-slate-200' id='masalah'>
   <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
     
-    <!-- Section Header -->
     <div class='text-center max-w-3xl mx-auto mb-16'>
-      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-mono uppercase tracking-wider mb-3'>
-        <i class='fa-solid fa-hand-holding-heart'></i>
-        <span>Nilai Tambah &amp; Solusi Nyata</span>
+      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-rose-100 text-rose-800 text-xs font-mono uppercase tracking-wider mb-3'>
+        <i class='fa-solid fa-triangle-exclamation'></i>
+        <span>Kenyataan Sekolah Setiap Pagi</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Kemudahan yang Diberikan SISKEDIK
+        Tiga Beban yang Diam-Diam Menguras Waktu, Tenaga, dan Anggaran Sekolah
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        Meninggalkan kerumitan metode manual dan mesin fingerprint lama. SISKEDIK menghadirkan efisiensi total yang langsung dirasakan oleh seluruh warga sekolah.
+        Metode presensi lama sering kali menimbulkan ketidaknyamanan bagi guru, kecemasan bagi orang tua, dan beban tak terduga bagi keuangan sekolah.
       </p>
     </div>
 
-    <!-- PERBANDINGAN: SEBELUM VS SESUDAH SISKEDIK -->
-    <div class='mb-16'>
-      <div class='text-center mb-8'>
-        <span class='text-xs font-mono uppercase tracking-wider font-bold text-slate-500'>Perbandingan Operasional</span>
-        <h3 class='font-heading text-xl sm:text-2xl font-bold text-slate-900'>Sebelum vs Sesudah Menggunakan SISKEDIK</h3>
-      </div>
-
-      <div class='grid grid-cols-1 md:grid-cols-2 gap-6'>
-        
-        <!-- Kolom Sebelum -->
-        <div class='rounded-3xl p-6 sm:p-8 bg-rose-50/50 border border-rose-200/80 shadow-sm flex flex-col justify-between'>
-          <div>
-            <div class='flex items-center gap-3 mb-5'>
-              <div class='w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-lg'>
-                <i class='fa-solid fa-triangle-exclamation'></i>
-              </div>
-              <div>
-                <h4 class='font-heading font-bold text-base text-slate-900'>Sistem Presensi Lama</h4>
-                <p class='text-[11px] text-rose-700 font-medium'>Buku Manual &amp; Mesin Fingerprint Kuno</p>
-              </div>
+    <div class='grid grid-cols-1 md:grid-cols-3 gap-8'>
+      
+      <!-- Card 1: Kecemasan Orang Tua -->
+      <div class='light-card rounded-3xl p-6 sm:p-8 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-rose-300'>
+        <div>
+          <!-- Illustrative Graphic: Anxious Parent Phone -->
+          <div class='h-40 rounded-2xl bg-gradient-to-tr from-rose-50 to-orange-50 border border-rose-100 flex flex-col items-center justify-center p-4 mb-6 relative overflow-hidden'>
+            <div class='w-14 h-14 rounded-2xl bg-rose-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-rose-500/30 mb-2'>
+              <i class='fa-solid fa-heart-crack'></i>
             </div>
-            
-            <ul class='space-y-3.5 text-xs text-slate-600'>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-circle-xmark text-rose-500 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Antrean Lama &amp; Bersentuhan Fisik:</b> Siswa harus menempelkan jari satu per satu. Rentan gagal baca saat jari basah atau sensor kotor.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-circle-xmark text-rose-500 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Beban Administrasi Guru:</b> Guru kelas terbebani memanggil nama dan mencatat manual di buku setiap pagi hari.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-circle-xmark text-rose-500 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Orang Tua Khawatir:</b> Wali murid tidak tahu apakah putra-putrinya sudah sampai di sekolah atau berada di tempat lain.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-circle-xmark text-rose-500 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Lembur Rekap Bulanan:</b> Staf Tata Usaha memakan waktu berhari-hari menghitung kehadiran ratusan siswa untuk pelaporan rapor.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-circle-xmark text-rose-500 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Biaya Berlangganan Mahal:</b> Aplikasi cloud sering mengenakan tarif bulanan per siswa yang membebani kas operasional sekolah.</span>
-              </li>
-            </ul>
-          </div>
-          
-          <div class='mt-6 pt-4 border-t border-rose-200/60 text-center text-xs font-semibold text-rose-700'>
-            Rentan ketidakakuratan, memakan waktu, dan tidak transparan.
-          </div>
-        </div>
-
-        <!-- Kolom Sesudah (SISKEDIK) -->
-        <div class='rounded-3xl p-6 sm:p-8 bg-emerald-50/50 border-2 border-emerald-500/60 shadow-md shadow-emerald-500/5 flex flex-col justify-between relative overflow-hidden'>
-          <div class='absolute top-3 right-3 bg-emerald-600 text-white text-[10px] font-bold px-3 py-1 rounded-full uppercase tracking-wider'>
-            Solusi Unggul
-          </div>
-          <div>
-            <div class='flex items-center gap-3 mb-5'>
-              <div class='w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-lg'>
-                <i class='fa-solid fa-circle-check'></i>
-              </div>
-              <div>
-                <h4 class='font-heading font-bold text-base text-slate-900'>Dengan SISKEDIK</h4>
-                <p class='text-[11px] text-emerald-700 font-medium'>Face Recognition AI &amp; Server Mandiri</p>
-              </div>
+            <div class='text-xs font-mono text-rose-800 font-bold flex items-center gap-1.5'>
+              <i class='fa-solid fa-clock'></i> 07:15 WIB — Tanpa Kabar
             </div>
-            
-            <ul class='space-y-3.5 text-xs text-slate-700'>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Presensi Cepat di Kelas (&lt; 1 Detik):</b> Siswa cukup menatap kamera di kelas melalui Portal Kelas. Cepat, higienis, anti titip absen, dan suasana kelas tertib kondusif.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Guru Fokus Mendidik:</b> Kehadiran otomatis terdata tanpa perlu waktu mengabsen manual di awal jam pembelajaran.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Notifikasi Instan WhatsApp:</b> Orang tua langsung menerima info jam kedatangan dan kepulangan anak di ponsel mereka.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Rekapitulasi 1-Klik Siap Cetak:</b> Matriks bulanan 1–31 hari dan evaluasi semester ber-kop resmi langsung siap tanda tangan.</span>
-              </li>
-              <li class='flex items-start gap-2.5'>
-                <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Bebas Biaya Bulanan:</b> Satu kali implementasi di komputer sekolah tanpa tagihan berkala atau biaya per siswa.</span>
-              </li>
-            </ul>
+            <div class='mt-1 text-[10px] text-slate-500 text-center'>
+              "Apakah anak saya sudah sampai di kelas atau membolos?"
+            </div>
           </div>
-          
-          <div class='mt-6 pt-4 border-t border-emerald-200/80 text-center text-xs font-bold text-emerald-800'>
-            Modern, hemat anggaran, akurat, dan meningkatkan kredibilitas sekolah.
-          </div>
-        </div>
 
-      </div>
-    </div>
-
-    <!-- KEMUDAHAN INPUT DATA SISWA & GURU (EXCEL 1-KLIK) -->
-    <div class='mb-16 light-card rounded-3xl p-6 sm:p-10 bg-white border border-slate-200 shadow-md'>
-      <div class='grid grid-cols-1 lg:grid-cols-12 gap-8 items-center'>
-        
-        <div class='lg:col-span-7 space-y-4'>
-          <div class='inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-mono font-bold uppercase tracking-wider'>
-            <i class='fa-solid fa-file-excel text-emerald-600 text-sm'></i>
-            <span>Kemudahan Entri Data</span>
-          </div>
-          <h3 class='font-heading text-xl sm:text-3xl font-extrabold text-slate-900 tracking-tight leading-tight'>
-            Khawatir Repot Memasukkan Data Ratusan Siswa? <br class='hidden sm:block'/>
-            <span class='text-sky-600'>Cukup 1-Klik via Impor Excel!</span>
+          <h3 class='font-heading font-bold text-lg text-slate-900 mb-2.5'>
+            1. Kecemasan Orang Tua Tanpa Kepastian Kabar
           </h3>
           <p class='text-xs sm:text-sm text-slate-600 leading-relaxed'>
-            Anda tidak perlu mengetik satu per satu nama, NISN, atau kelas dari awal. SISKEDIK menyediakan template Excel siap pakai yang dapat langsung disalin dari data sekolah yang sudah ada.
+            Setiap pagi orang tua melepas anak dengan rasa cemas. Ketiadaan kabar instan membuat ayah dan ibu bertanya-tanya sepanjang jam kerja apakah anak benar-benar telah sampai di kelas dengan aman.
           </p>
-          
-          <div class='grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2'>
-            <div class='p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3'>
-              <div class='w-8 h-8 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-sm shrink-0'>
-                <i class='fa-solid fa-copy'></i>
-              </div>
-              <div>
-                <h5 class='font-heading font-bold text-xs text-slate-900 mb-0.5'>Salin Data yang Ada</h5>
-                <p class='text-[11px] text-slate-500'>Cukup salin dari buku induk siswa atau file Excel rombel sekolah Anda.</p>
-              </div>
-            </div>
-
-            <div class='p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3'>
-              <div class='w-8 h-8 rounded-lg bg-sky-100 text-sky-700 flex items-center justify-center font-bold text-sm shrink-0'>
-                <i class='fa-solid fa-bolt'></i>
-              </div>
-              <div>
-                <h5 class='font-heading font-bold text-xs text-slate-900 mb-0.5'>Impor Hitungan Detik</h5>
-                <p class='text-[11px] text-slate-500'>Ratusan siswa, wali kelas, dan nomor WhatsApp orang tua langsung terdaftar rapi.</p>
-              </div>
-            </div>
-
-            <div class='p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3'>
-              <div class='w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center font-bold text-sm shrink-0'>
-                <i class='fa-solid fa-camera-retro'></i>
-              </div>
-              <div>
-                <h5 class='font-heading font-bold text-xs text-slate-900 mb-0.5'>Foto Wajah Kilat</h5>
-                <p class='text-[11px] text-slate-500'>Siswa cukup bergantian di depan webcam 3 detik per anak untuk registrasi biometrik.</p>
-              </div>
-            </div>
-
-            <div class='p-3.5 rounded-xl bg-slate-50 border border-slate-200 flex items-start gap-3'>
-              <div class='w-8 h-8 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center font-bold text-sm shrink-0'>
-                <i class='fa-solid fa-user-plus'></i>
-              </div>
-              <div>
-                <h5 class='font-heading font-bold text-xs text-slate-900 mb-0.5'>Form Siswa Baru</h5>
-                <p class='text-[11px] text-slate-500'>Tersedia form manual simpel jika sewaktu-waktu ada siswa baru atau pindahan.</p>
-              </div>
-            </div>
-          </div>
         </div>
 
-        <div class='lg:col-span-5 flex flex-col justify-center'>
-          <!-- Real Screenshot Manajemen Peserta Didik & Impor Excel -->
-          <div class='rounded-2xl overflow-hidden border border-slate-200 shadow-xl bg-slate-900 group aspect-video relative'>
-            <img alt='Tampilan Asli Manajemen Peserta Didik dan Impor Excel' class='w-full h-full object-cover group-hover:scale-105 transition-transform duration-300' src='{get_img("peserta_didik", "07_peserta_didik.webp")}'/>
-            <span class='absolute top-3 left-3 bg-emerald-600 text-white text-[10px] font-bold px-2 py-0.5 rounded shadow-sm'>
-              Fitur Impor Excel
-            </span>
-          </div>
-          <div class='mt-3 p-3 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-between text-xs text-emerald-900 font-medium'>
-            <div class='flex items-center gap-2'>
-              <i class='fa-solid fa-file-excel text-emerald-600 text-base'></i>
-              <span>Dukungan Penuh File Excel Standar (.xlsx)</span>
-            </div>
-            <span class='text-[10px] font-bold px-2 py-0.5 bg-emerald-600 text-white rounded'>Impor &lt; 5 Detik</span>
-          </div>
+        <div class='pt-4 mt-6 border-t border-slate-200/80 text-[11px] font-semibold text-rose-700 flex items-center gap-1.5'>
+          <i class='fa-solid fa-circle-exclamation'></i>
+          <span>Menimbulkan kekhawatiran orang tua</span>
         </div>
-
       </div>
+
+      <!-- Card 2: Waktu Mengajar Guru Tersita -->
+      <div class='light-card rounded-3xl p-6 sm:p-8 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-amber-300'>
+        <div>
+          <!-- Illustrative Graphic: Paper Attendance Stack -->
+          <div class='h-40 rounded-2xl bg-gradient-to-tr from-amber-50 to-yellow-50 border border-amber-100 flex flex-col items-center justify-center p-4 mb-6 relative overflow-hidden'>
+            <div class='w-14 h-14 rounded-2xl bg-amber-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-amber-500/30 mb-2'>
+              <i class='fa-solid fa-hourglass-half'></i>
+            </div>
+            <div class='text-xs font-mono text-amber-900 font-bold flex items-center gap-1.5'>
+              <i class='fa-solid fa-file-pen'></i> 15 Menit Tersita Tiap Pagi
+            </div>
+            <div class='mt-1 text-[10px] text-slate-500 text-center'>
+              Memanggil 35 nama satu per satu + lembur rekap bulanan
+            </div>
+          </div>
+
+          <h3 class='font-heading font-bold text-lg text-slate-900 mb-2.5'>
+            2. Waktu Emas Belajar Mengajar Terbuang Sia-Sia
+          </h3>
+          <p class='text-xs sm:text-sm text-slate-600 leading-relaxed'>
+            15 menit pertama di kelas—waktu saat konsentrasi siswa paling prima—habis hanya untuk memanggil absen manual. Di akhir semester, guru dan staf TU harus lembur berhari-hari hanya untuk menghitung kehadiran rapor.
+          </p>
+        </div>
+
+        <div class='pt-4 mt-6 border-t border-slate-200/80 text-[11px] font-semibold text-amber-700 flex items-center gap-1.5'>
+          <i class='fa-solid fa-clock-rotate-left'></i>
+          <span>Menguras energi &amp; waktu mendidik</span>
+        </div>
+      </div>
+
+      <!-- Card 3: Jeratan Biaya Bulanan & Alat Rusak -->
+      <div class='light-card rounded-3xl p-6 sm:p-8 bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-purple-300'>
+        <div>
+          <!-- Illustrative Graphic: Broken Fingerprint & Billing -->
+          <div class='h-40 rounded-2xl bg-gradient-to-tr from-purple-50 to-indigo-50 border border-purple-100 flex flex-col items-center justify-center p-4 mb-6 relative overflow-hidden'>
+            <div class='w-14 h-14 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-2xl shadow-lg shadow-purple-600/30 mb-2'>
+              <i class='fa-solid fa-receipt'></i>
+            </div>
+            <div class='text-xs font-mono text-purple-900 font-bold flex items-center gap-1.5'>
+              <i class='fa-solid fa-ban'></i> Mesin Sidik Jari Sering Error
+            </div>
+            <div class='mt-1 text-[10px] text-slate-500 text-center'>
+              + Tagihan sewa server awan jutaan rupiah per tahun
+            </div>
+          </div>
+
+          <h3 class='font-heading font-bold text-lg text-slate-900 mb-2.5'>
+            3. Jeratan Biaya Bulanan &amp; Fingerprint yang Macet
+          </h3>
+          <p class='text-xs sm:text-sm text-slate-600 leading-relaxed'>
+            Mesin fingerprint lambat membaca saat tangan siswa berkeringat atau kotor, memicu antrean berdesakan. Sementara platform cloud terus menarik biaya langganan per kepala yang membebani kas sekolah.
+          </p>
+        </div>
+
+        <div class='pt-4 mt-6 border-t border-slate-200/80 text-[11px] font-semibold text-purple-700 flex items-center gap-1.5'>
+          <i class='fa-solid fa-coins'></i>
+          <span>Pemborosan anggaran kas sekolah</span>
+        </div>
+      </div>
+
     </div>
 
-    <!-- KEMUDAHAN BERDASARKAN PERAN (WHO BENEFITS) -->
-    <div>
-      <div class='text-center mb-10'>
-        <span class='text-xs font-mono uppercase tracking-wider font-bold text-teal-600'>Dampak Positif Nyata</span>
-        <h3 class='font-heading text-xl sm:text-2xl font-bold text-slate-900'>Kemudahan Nyata untuk Setiap Pihak</h3>
+  </div>
+</section>
+
+<!-- SECTION 3: FITUR UNGGULAN BERBASIS ILUSTRASI (FEATURE ILLUSTRATIONS) -->
+<section class='py-16 sm:py-24 bg-slate-50 border-b border-slate-200' id='fitur'>
+  <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+    
+    <div class='text-center max-w-3xl mx-auto mb-16'>
+      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100 text-sky-800 text-xs font-mono uppercase tracking-wider mb-3'>
+        <i class='fa-solid fa-wand-magic-sparkles'></i>
+        <span>Solusi Cerdas SISKEDIK</span>
+      </div>
+      <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
+        Bagaimana SISKEDIK Mengubah Suasana Sekolah Menjadi Nyaman &amp; Modern
+      </h2>
+      <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
+        Setiap fitur dirancang khusus untuk memecahkan beban harian sekolah dengan teknologi yang ringan, bersahabat, dan dapat diandalkan.
+      </p>
+    </div>
+
+    <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8'>
+      
+      <!-- Illustration Card 1: Presensi Wajah AI & Audio Konfirmasi -->
+      <div class='light-card rounded-3xl p-6 sm:p-7 bg-white border border-slate-200 flex flex-col justify-between group hover:border-sky-300'>
+        <div>
+          <!-- Illustrative Graphic: Camera Viewfinder with AI Face -->
+          <div class='rounded-2xl bg-slate-900 p-4 mb-5 text-white relative overflow-hidden border border-slate-800'>
+            <div class='flex items-center justify-between pb-2 border-b border-slate-800 text-[10px] text-slate-400 font-mono'>
+              <span><i class='fa-solid fa-chalkboard-user text-emerald-400 mr-1'></i> Portal Kelas VIII-A</span>
+              <span class='text-emerald-400 font-bold'>ONLINE OFFLINE</span>
+            </div>
+            
+            <div class='py-4 flex flex-col items-center justify-center text-center'>
+              <!-- Biometric Target Box -->
+              <div class='w-20 h-20 rounded-2xl border-2 border-emerald-400 bg-slate-800/80 flex items-center justify-center relative mb-2 shadow-lg shadow-emerald-500/20'>
+                <i class='fa-solid fa-user text-3xl text-slate-300'></i>
+                <span class='absolute -bottom-2.5 bg-emerald-600 text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow'>
+                  Akurasi 99.4%
+                </span>
+              </div>
+              <div class='font-heading font-bold text-sm text-white mt-1'>Ahmad Fauzi</div>
+              <div class='text-[10px] text-slate-400 font-mono'>NISN: 0084729184 • Hadir Tepat Waktu</div>
+            </div>
+
+            <div class='p-2 rounded-xl bg-sky-500/10 border border-sky-500/30 flex items-center gap-2 text-[10px] text-sky-300'>
+              <i class='fa-solid fa-volume-high text-sky-400 shrink-0'></i>
+              <span>Audio Speaker: <i>"Selamat pagi Ahmad Fauzi!"</i></span>
+            </div>
+          </div>
+
+          <h3 class='font-heading font-bold text-base sm:text-lg text-slate-900 mb-2'>
+            1. Presensi Wajah AI &amp; Sapaan Ramah
+          </h3>
+          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
+            Siswa cukup berdiri sejenak di depan webcam portal kelas. AI memverifikasi wajah &lt; 1 detik dan speaker memutar sapaan nama siswa secara personal yang membangkitkan rasa percaya diri anak.
+          </p>
+        </div>
+
+        <div class='pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-sky-700'>
+          <span><i class='fa-solid fa-bolt mr-1'></i> Tanpa Sentuh (Higienis)</span>
+          <span><i class='fa-solid fa-wifi-slash mr-1'></i> 100% Offline</span>
+        </div>
       </div>
 
-      <div class='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5'>
-        
-        <div class='p-5 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-          <div class='w-10 h-10 rounded-xl bg-sky-100 text-sky-600 flex items-center justify-center text-lg mb-3'>
+      <!-- Illustration Card 2: WhatsApp Gateway Otomatis -->
+      <div class='light-card rounded-3xl p-6 sm:p-7 bg-white border border-slate-200 flex flex-col justify-between group hover:border-emerald-300'>
+        <div>
+          <!-- Illustrative Graphic: WhatsApp Message Bubble -->
+          <div class='rounded-2xl bg-emerald-50/60 p-4 mb-5 border border-emerald-100 relative'>
+            <div class='flex items-center gap-2 pb-2 mb-2 border-b border-emerald-200/60'>
+              <div class='w-7 h-7 rounded-full bg-emerald-600 text-white flex items-center justify-center text-xs'>
+                <i class='fa-brands fa-whatsapp'></i>
+              </div>
+              <div>
+                <div class='text-xs font-bold text-slate-900 leading-tight'>SISKEDIK Info Sekolah</div>
+                <div class='text-[10px] text-slate-500'>Online • Pengirim Resmi</div>
+              </div>
+            </div>
+
+            <!-- Authentic Chat Bubble -->
+            <div class='bg-white rounded-2xl rounded-tl-none p-3 text-[11px] text-slate-800 leading-relaxed shadow-sm border border-emerald-100'>
+              <div class='font-bold text-emerald-800 mb-1 flex items-center gap-1 text-[10px] uppercase'>
+                <i class='fa-solid fa-bell text-emerald-600'></i> Pemberitahuan Kehadiran
+              </div>
+              <p class='text-[11px] mb-1.5'>Yth. Wali Murid dari <b>Ahmad Fauzi</b>,</p>
+              <div class='bg-emerald-50/80 rounded-lg p-2 font-mono text-[10px] space-y-0.5 mb-1.5 text-slate-700'>
+                <div>• Waktu : <b>06:45:12 WIB</b></div>
+                <div>• Kelas : <b>Kelas VIII-A</b></div>
+                <div>• Status: <b class='text-emerald-700'>HADIR (TEPAT WAKTU)</b></div>
+              </div>
+              <div class='flex items-center justify-between text-[9px] text-slate-400 mt-1'>
+                <span>SMP BINA INSANI MANDIRI</span>
+                <span class='text-sky-600 font-bold'>06:45 <i class='fa-solid fa-check-double'></i></span>
+              </div>
+            </div>
+          </div>
+
+          <h3 class='font-heading font-bold text-base sm:text-lg text-slate-900 mb-2'>
+            2. WhatsApp Instan ke Ponsel Orang Tua
+          </h3>
+          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
+            Menghapus rasa cemas orang tua di rumah. Begitu siswa terabsen di kelas, WhatsApp Gateway sekolah otomatis mengirimkan konfirmasi kehadiran dengan jeda antrean dinamis yang aman dari pemblokiran.
+          </p>
+        </div>
+
+        <div class='pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-emerald-700'>
+          <span><i class='fa-solid fa-shield-heart mr-1'></i> Orang Tua Tenang</span>
+          <span><i class='fa-solid fa-clock mr-1'></i> Jeda 3-7 Detik Aman</span>
+        </div>
+      </div>
+
+      <!-- Illustration Card 3: Rekap Matriks 1-Klik Siap Cetak -->
+      <div class='light-card rounded-3xl p-6 sm:p-7 bg-white border border-slate-200 flex flex-col justify-between group hover:border-indigo-300'>
+        <div>
+          <!-- Illustrative Graphic: Matrix Sheet & Kop Surat -->
+          <div class='rounded-2xl bg-indigo-50/40 p-4 mb-5 border border-indigo-100 relative'>
+            <div class='text-center pb-2 border-b border-indigo-200/60 mb-2'>
+              <span class='text-[9px] font-mono uppercase tracking-wider text-slate-500 block font-bold'>KOP SURAT RESMI INSTANSI</span>
+              <span class='text-xs font-heading font-bold text-slate-900'>REKAP KEHADIRAN KELAS VIII-A</span>
+            </div>
+
+            <!-- Mini Matrix Table -->
+            <div class='bg-white rounded-xl border border-indigo-100 overflow-hidden text-[10px] font-mono shadow-sm'>
+              <div class='bg-slate-100 px-2 py-1 flex justify-between font-bold text-slate-700 border-b border-slate-200'>
+                <span>Nama Siswa</span>
+                <span>Tgl 1 s.d 31</span>
+                <span>Total</span>
+              </div>
+              <div class='px-2 py-1.5 flex justify-between items-center border-b border-slate-100 bg-emerald-50/30'>
+                <span class='font-bold text-slate-900'>Ahmad Fauzi</span>
+                <span class='text-emerald-700 font-bold'>[H] [H] [H]...</span>
+                <span class='text-emerald-700 font-bold'>100%</span>
+              </div>
+              <div class='px-2 py-1.5 flex justify-between items-center text-slate-500'>
+                <span>Anisa Rahma</span>
+                <span class='text-emerald-700 font-bold'>[H] [H] [H]...</span>
+                <span class='text-emerald-700 font-bold'>100%</span>
+              </div>
+            </div>
+
+            <div class='mt-2 flex items-center justify-between text-[9px] text-slate-500'>
+              <span>Pengesahan Kepala Sekolah: [OK]</span>
+              <span class='text-indigo-600 font-bold'>Siap Cetak 1-Klik</span>
+            </div>
+          </div>
+
+          <h3 class='font-heading font-bold text-base sm:text-lg text-slate-900 mb-2'>
+            3. Rekap Matriks 1-Klik Siap Cetak
+          </h3>
+          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
+            Tinggalkan kebiasaan lembur berhari-hari. Rekapitulasi harian, matriks 1–31 hari bulanan, dan evaluasi semester langsung terbit rapi ber-kop surat resmi instansi serta kolom tanda tangan pimpinan.
+          </p>
+        </div>
+
+        <div class='pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-indigo-700'>
+          <span><i class='fa-solid fa-print mr-1'></i> Bebas Lembur Rapor</span>
+          <span><i class='fa-solid fa-file-signature mr-1'></i> Ber-Kop Resmi</span>
+        </div>
+      </div>
+
+      <!-- Illustration Card 4: Portal Mandiri & Dual QR -->
+      <div class='light-card rounded-3xl p-6 sm:p-7 bg-white border border-slate-200 flex flex-col justify-between group hover:border-cyan-300'>
+        <div>
+          <!-- Illustrative Graphic: Dual QR Poster Illustration -->
+          <div class='rounded-2xl bg-cyan-50/50 p-4 mb-5 border border-cyan-100 flex flex-col items-center justify-center text-center'>
+            <div class='w-full grid grid-cols-2 gap-2 mb-2'>
+              <div class='p-2.5 rounded-xl bg-white border border-cyan-200 shadow-sm flex flex-col items-center'>
+                <div class='w-10 h-10 rounded-lg bg-slate-900 text-white flex items-center justify-center text-xl mb-1'>
+                  <i class='fa-solid fa-qrcode'></i>
+                </div>
+                <span class='text-[9px] font-bold text-slate-900'>QR 1: WiFi</span>
+                <span class='text-[8px] text-slate-500'>Sambung Otomatis</span>
+              </div>
+              <div class='p-2.5 rounded-xl bg-white border border-cyan-200 shadow-sm flex flex-col items-center'>
+                <div class='w-10 h-10 rounded-lg bg-sky-600 text-white flex items-center justify-center text-xl mb-1'>
+                  <i class='fa-solid fa-mobile-screen-button'></i>
+                </div>
+                <span class='text-[9px] font-bold text-slate-900'>QR 2: Portal</span>
+                <span class='text-[8px] text-slate-500'>Buka via Peramban</span>
+              </div>
+            </div>
+            <span class='text-[10px] font-mono text-cyan-800 font-bold'>Poster A4 Siap Cetak &amp; Tempel di Kelas</span>
+          </div>
+
+          <h3 class='font-heading font-bold text-base sm:text-lg text-slate-900 mb-2'>
+            4. Tanpa Install Aplikasi di HP
+          </h3>
+          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
+            Guru dan siswa tidak perlu mengunduh aplikasi apa pun dari toko aplikasi. Cukup scan poster Dual QR untuk otomatis tersambung ke WiFi dan membuka portal kelas langsung di browser HP.
+          </p>
+        </div>
+
+        <div class='pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-cyan-700'>
+          <span><i class='fa-solid fa-mobile-screen mr-1'></i> Hemat Memori HP</span>
+          <span><i class='fa-solid fa-qrcode mr-1'></i> Dual QR Instan</span>
+        </div>
+      </div>
+
+      <!-- Illustration Card 5: Impor Data Massal Excel -->
+      <div class='light-card rounded-3xl p-6 sm:p-7 bg-white border border-slate-200 flex flex-col justify-between group hover:border-emerald-300'>
+        <div>
+          <!-- Illustrative Graphic: Excel Import Flow -->
+          <div class='rounded-2xl bg-emerald-50/50 p-4 mb-5 border border-emerald-100'>
+            <div class='flex items-center justify-between p-2 rounded-xl bg-white border border-emerald-200 shadow-sm mb-2'>
+              <div class='flex items-center gap-2'>
+                <i class='fa-solid fa-file-excel text-emerald-600 text-xl'></i>
+                <div>
+                  <div class='text-[10px] font-bold text-slate-900'>Template_Siswa.xlsx</div>
+                  <div class='text-[9px] text-slate-500 font-mono'>NISN • Nama • Kelas • WA Wali</div>
+                </div>
+              </div>
+              <span class='text-[9px] font-bold bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded'>1-Klik</span>
+            </div>
+
+            <div class='py-2 px-3 rounded-xl bg-slate-900 text-white text-[10px] font-mono flex items-center justify-between'>
+              <span><i class='fa-solid fa-database text-sky-400 mr-1.5'></i> Database SQLite</span>
+              <span class='text-emerald-400 font-bold'>Selesai &lt; 5 Detik</span>
+            </div>
+          </div>
+
+          <h3 class='font-heading font-bold text-base sm:text-lg text-slate-900 mb-2'>
+            5. Impor Data Cepat via Excel Standar
+          </h3>
+          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
+            Khawatir repot memasukkan ratusan siswa? Cukup salin dari buku induk sekolah ke format Excel kami, unggah satu kali, dan seluruh data siswa, kelas, serta nomor kontak orang tua langsung terdaftar.
+          </p>
+        </div>
+
+        <div class='pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-emerald-700'>
+          <span><i class='fa-solid fa-file-excel mr-1'></i> Format Standar .xlsx</span>
+          <span><i class='fa-solid fa-keyboard mr-1'></i> Tanpa Ketik Ulang</span>
+        </div>
+      </div>
+
+      <!-- Illustration Card 6: 100% Offline & Kedaulatan Data -->
+      <div class='light-card rounded-3xl p-6 sm:p-7 bg-white border border-slate-200 flex flex-col justify-between group hover:border-purple-300'>
+        <div>
+          <!-- Illustrative Graphic: Local Storage Shield -->
+          <div class='rounded-2xl bg-purple-50/50 p-4 mb-5 border border-purple-100 text-center flex flex-col items-center justify-center'>
+            <div class='w-12 h-12 rounded-2xl bg-purple-600 text-white flex items-center justify-center text-xl shadow-lg shadow-purple-600/30 mb-2'>
+              <i class='fa-solid fa-shield-halved'></i>
+            </div>
+            <div class='text-xs font-bold text-slate-900'>100% Server Mandiri di Sekolah</div>
+            <div class='text-[10px] text-slate-500 font-mono mt-0.5'>Bebas Kebocoran Server Awan • Backup ZIP Mandiri</div>
+          </div>
+
+          <h3 class='font-heading font-bold text-base sm:text-lg text-slate-900 mb-2'>
+            6. Kedaulatan Data &amp; Bebas Kuota
+          </h3>
+          <p class='text-xs text-slate-600 leading-relaxed mb-3'>
+            Seluruh foto wajah, catatan kehadiran, dan data pribadi siswa tersimpan secara aman di dalam komputer sekolah Anda sendiri. Tidak ada data yang diunggah ke pihak ketiga dan tidak terganggu saat internet mati.
+          </p>
+        </div>
+
+        <div class='pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-semibold text-purple-700'>
+          <span><i class='fa-solid fa-lock mr-1'></i> Enkripsi Database Lokal</span>
+          <span><i class='fa-solid fa-cloud-slash mr-1'></i> Bebas Sewa Awan</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 4: KISAH PAGI DI SEKOLAH (EMOTIONAL WORKFLOW STORYTELLING) -->
+<section class='py-16 sm:py-24 bg-white border-b border-slate-200' id='kisah'>
+  <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+    
+    <div class='text-center max-w-3xl mx-auto mb-16'>
+      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-mono uppercase tracking-wider mb-3'>
+        <i class='fa-solid fa-sun'></i>
+        <span>Kisah Pagi Penuh Senyuman</span>
+      </div>
+      <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
+        Dari Langkah Siswa di Kelas Hingga Senyuman Orang Tua di Rumah
+      </h2>
+      <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
+        Lihat bagaimana rutinitas pagi di sekolah Anda berubah menjadi momen yang tenang, tertib, dan membahagiakan.
+      </p>
+    </div>
+
+    <!-- 5-Step Storyline Grid -->
+    <div class='grid grid-cols-1 md:grid-cols-5 gap-4 relative'>
+      
+      <!-- Story 1 -->
+      <div class='light-card p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between relative group hover:border-sky-400'>
+        <div>
+          <div class='flex items-center justify-between mb-3'>
+            <span class='w-8 h-8 rounded-xl bg-sky-600 text-white font-bold text-xs flex items-center justify-center shadow-md shadow-sky-600/20'>
+              1
+            </span>
+            <span class='text-[10px] font-mono text-slate-400 font-bold'>06:45 WIB</span>
+          </div>
+          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Siswa Tiba di Kelas</h4>
+          <p class='text-xs text-slate-600 leading-relaxed'>
+            Siswa memasuki ruang kelas dan berdiri sejenak di depan webcam portal kelas yang disiapkan guru.
+          </p>
+        </div>
+        <div class='pt-3 mt-4 border-t border-slate-200 text-[10px] font-semibold text-sky-700'>
+          <i class='fa-solid fa-camera mr-1'></i> Wajah Terpindai &lt; 1 Detik
+        </div>
+      </div>
+
+      <!-- Story 2 -->
+      <div class='light-card p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between relative group hover:border-sky-400'>
+        <div>
+          <div class='flex items-center justify-between mb-3'>
+            <span class='w-8 h-8 rounded-xl bg-sky-600 text-white font-bold text-xs flex items-center justify-center shadow-md shadow-sky-600/20'>
+              2
+            </span>
+            <span class='text-[10px] font-mono text-sky-600 font-bold'>+1 Detik</span>
+          </div>
+          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Sapaan Ramah Suara</h4>
+          <p class='text-xs text-slate-600 leading-relaxed'>
+            Speaker kelas menyapa hangat menyebut nama siswa. Siswa tersenyum senang dan termotivasi belajar.
+          </p>
+        </div>
+        <div class='pt-3 mt-4 border-t border-slate-200 text-[10px] font-semibold text-sky-700'>
+          <i class='fa-solid fa-volume-high mr-1'></i> Anak Merasa Dihargai
+        </div>
+      </div>
+
+      <!-- Story 3 -->
+      <div class='light-card p-5 rounded-2xl bg-emerald-50/50 border border-emerald-200 flex flex-col justify-between relative group hover:border-emerald-400'>
+        <div>
+          <div class='flex items-center justify-between mb-3'>
+            <span class='w-8 h-8 rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shadow-md shadow-emerald-600/20'>
+              3
+            </span>
+            <span class='text-[10px] font-mono text-emerald-700 font-bold'>+3 Detik</span>
+          </div>
+          <h4 class='font-heading font-bold text-sm text-emerald-950 mb-1.5'>Kabar Tiba di HP Ibu</h4>
+          <p class='text-xs text-slate-600 leading-relaxed'>
+            WhatsApp bergetar di ponsel orang tua mengabarkan putra/putrinya sudah tiba di kelas tepat waktu.
+          </p>
+        </div>
+        <div class='pt-3 mt-4 border-t border-emerald-200 text-[10px] font-semibold text-emerald-800'>
+          <i class='fa-brands fa-whatsapp mr-1'></i> Orang Tua Tenang Bekerja
+        </div>
+      </div>
+
+      <!-- Story 4 -->
+      <div class='light-card p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between relative group hover:border-indigo-400'>
+        <div>
+          <div class='flex items-center justify-between mb-3'>
+            <span class='w-8 h-8 rounded-xl bg-indigo-600 text-white font-bold text-xs flex items-center justify-center shadow-md shadow-indigo-600/20'>
+              4
+            </span>
+            <span class='text-[10px] font-mono text-indigo-600 font-bold'>07:00 WIB</span>
+          </div>
+          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Guru Fokus Mengajar</h4>
+          <p class='text-xs text-slate-600 leading-relaxed'>
+            Tanpa memanggil absen kertas, guru cukup melihat layar HP: seluruh rombel telah terdata lengkap.
+          </p>
+        </div>
+        <div class='pt-3 mt-4 border-t border-slate-200 text-[10px] font-semibold text-indigo-700'>
+          <i class='fa-solid fa-chalkboard-user mr-1'></i> Waktu Belajar Maksimal
+        </div>
+      </div>
+
+      <!-- Story 5 -->
+      <div class='light-card p-5 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col justify-between relative group hover:border-purple-400'>
+        <div>
+          <div class='flex items-center justify-between mb-3'>
+            <span class='w-8 h-8 rounded-xl bg-purple-600 text-white font-bold text-xs flex items-center justify-center shadow-md shadow-purple-600/20'>
+              5
+            </span>
+            <span class='text-[10px] font-mono text-purple-600 font-bold'>Akhir Bulan</span>
+          </div>
+          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Cetak Rekap 1-Klik</h4>
+          <p class='text-xs text-slate-600 leading-relaxed'>
+            Matriks kalender dan persentase kehadiran rapor langsung terbit rapi ber-kop resmi tanpa lembur.
+          </p>
+        </div>
+        <div class='pt-3 mt-4 border-t border-slate-200 text-[10px] font-semibold text-purple-700'>
+          <i class='fa-solid fa-print mr-1'></i> Siap Validasi Pimpinan
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 5: PERBANDINGAN SEBELUM VS SESUDAH SISKEDIK -->
+<section class='py-16 sm:py-24 bg-slate-50 border-b border-slate-200' id='perbandingan'>
+  <div class='max-w-6xl mx-auto px-4 sm:px-6 lg:px-8'>
+    
+    <div class='text-center max-w-3xl mx-auto mb-16'>
+      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-200 text-slate-800 text-xs font-mono uppercase tracking-wider mb-3'>
+        <i class='fa-solid fa-code-compare'></i>
+        <span>Perbandingan Nyata</span>
+      </div>
+      <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
+        Sebelum vs Sesudah Menggunakan SISKEDIK
+      </h2>
+      <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
+        Perbedaan mendasar yang langsung dirasakan oleh seluruh warga sekolah sejak hari pertama implementasi.
+      </p>
+    </div>
+
+    <div class='grid grid-cols-1 md:grid-cols-2 gap-8'>
+      
+      <!-- Era Lama -->
+      <div class='rounded-3xl p-6 sm:p-8 bg-rose-50/50 border border-rose-200/80 shadow-sm'>
+        <div class='flex items-center gap-3 mb-6'>
+          <div class='w-10 h-10 rounded-xl bg-rose-500 text-white flex items-center justify-center text-lg'>
+            <i class='fa-solid fa-xmark'></i>
+          </div>
+          <div>
+            <h3 class='font-heading font-bold text-lg text-rose-950'>Metode Presensi Konvensional</h3>
+            <span class='text-xs text-rose-700 font-mono'>Fingerprint Lama &amp; Buku Kertas</span>
+          </div>
+        </div>
+
+        <ul class='space-y-4 text-xs sm:text-sm text-slate-700'>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-xmark text-rose-500 mt-1 shrink-0'></i>
+            <span><b>Antrean Berdesakan:</b> Mesin sidik jari sering gagal membaca jari basah/kotor, memicu antrean dan keterlambatan.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-xmark text-rose-500 mt-1 shrink-0'></i>
+            <span><b>Jam Mengajar Terpotong:</b> Guru menghabiskan 15 menit awal pelajaran untuk memanggil nama murid satu per satu.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-xmark text-rose-500 mt-1 shrink-0'></i>
+            <span><b>Orang Tua Khawatir:</b> Tidak ada kepastian apakah anak benar-benar sudah tiba di sekolah atau membolos.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-xmark text-rose-500 mt-1 shrink-0'></i>
+            <span><b>Lembur Rekap Rapor:</b> Staf dan wali kelas harus menghitung manual ratusan kehadiran di akhir semester.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-xmark text-rose-500 mt-1 shrink-0'></i>
+            <span><b>Beban Tagihan Bulanan:</b> Biaya sewa aplikasi awan per siswa yang terus menguras anggaran operasional sekolah.</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Bersama SISKEDIK -->
+      <div class='rounded-3xl p-6 sm:p-8 bg-emerald-50/50 border border-emerald-200/80 shadow-sm'>
+        <div class='flex items-center gap-3 mb-6'>
+          <div class='w-10 h-10 rounded-xl bg-emerald-600 text-white flex items-center justify-center text-lg shadow-md shadow-emerald-600/30'>
+            <i class='fa-solid fa-check'></i>
+          </div>
+          <div>
+            <h3 class='font-heading font-bold text-lg text-emerald-950'>Bersama SISKEDIK</h3>
+            <span class='text-xs text-emerald-700 font-mono'>AI Mandiri &amp; Otomasi Penuh</span>
+          </div>
+        </div>
+
+        <ul class='space-y-4 text-xs sm:text-sm text-slate-700'>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0'></i>
+            <span><b>Presensi Kilat &lt; 1 Detik:</b> Cukup tatap kamera di kelas tanpa sentuh alat apa pun, cepat dan higienis.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0'></i>
+            <span><b>Guru Fokus Mendidik:</b> Kehadiran otomatis terdata di layar HP guru; pelajaran langsung dimulai tepat waktu.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0'></i>
+            <span><b>Ketenangan Orang Tua:</b> Notifikasi WhatsApp resmi langsung bergetar di ponsel ayah dan ibu secara otomatis.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0'></i>
+            <span><b>Rekap 1-Klik Siap Cetak:</b> Matriks kalender 1–31 hari dan rapor semester otomatis terbit ber-kop resmi lembaga.</span>
+          </li>
+          <li class='flex items-start gap-3'>
+            <i class='fa-solid fa-circle-check text-emerald-600 mt-1 shrink-0'></i>
+            <span><b>Sekali Beli Milik Selamanya:</b> Tanpa biaya bulanan per siswa dan tanpa ketergantungan sewa server awan.</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SECTION 6: MANFAAT UNTUK 4 PILAR SEKOLAH (WHO BENEFITS) -->
+<section class='py-16 sm:py-24 bg-white border-b border-slate-200' id='manfaat'>
+  <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
+    
+    <div class='text-center max-w-3xl mx-auto mb-16'>
+      <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-100 text-teal-800 text-xs font-mono uppercase tracking-wider mb-3'>
+        <i class='fa-solid fa-hand-holding-heart'></i>
+        <span>Dampak Nyata</span>
+      </div>
+      <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
+        Kebahagiaan dan Kemudahan untuk Seluruh Warga Sekolah
+      </h2>
+      <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
+        SISKEDIK dirancang bukan hanya sebagai perangkat lunak, melainkan sebagai jembatan kenyamanan antara sekolah, guru, orang tua, dan murid.
+      </p>
+    </div>
+
+    <div class='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6'>
+      
+      <!-- Kepala Sekolah -->
+      <div class='light-card p-6 rounded-3xl bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-sky-300'>
+        <div>
+          <div class='w-12 h-12 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-xl mb-4'>
             <i class='fa-solid fa-user-tie'></i>
           </div>
-          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Kepala Sekolah &amp; Yayasan</h4>
+          <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Kepala Sekolah &amp; Yayasan</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Kedisiplinan terpantau transparan, reputasi sekolah naik sebagai institusi digital modern, dan hemat anggaran operasional.
+            Kedisiplinan terpantau transparan dan akurat. Citra sekolah meningkat pesat sebagai lembaga pendidikan digital modern yang hemat anggaran.
           </p>
         </div>
+        <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-sky-700'>
+          Kredibilitas &amp; Hemat Anggaran
+        </div>
+      </div>
 
-        <div class='p-5 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-          <div class='w-10 h-10 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-lg mb-3'>
+      <!-- Guru & Wali Kelas -->
+      <div class='light-card p-6 rounded-3xl bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-emerald-300'>
+        <div>
+          <div class='w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-4'>
             <i class='fa-solid fa-chalkboard-user'></i>
           </div>
-          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Guru &amp; Wali Kelas</h4>
+          <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Guru &amp; Wali Kelas</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Bebas beban mencatat dan merekap kehadiran setiap bulan. Cukup pantau status rombel via smartphone dan fokus penuh pada proses mengajar.
+            Bebas dari beban memanggil absen dan mencatat kertas setiap hari. Cukup pantau status rombel via smartphone dan fokus penuh pada proses mengajar.
           </p>
         </div>
+        <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-emerald-700'>
+          Bebas Stres Administrasi
+        </div>
+      </div>
 
-        <div class='p-5 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-          <div class='w-10 h-10 rounded-xl bg-teal-100 text-teal-600 flex items-center justify-center text-lg mb-3'>
+      <!-- Orang Tua Murid -->
+      <div class='light-card p-6 rounded-3xl bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-teal-300'>
+        <div>
+          <div class='w-12 h-12 rounded-2xl bg-teal-100 text-teal-700 flex items-center justify-center text-xl mb-4'>
             <i class='fa-solid fa-people-roof'></i>
           </div>
-          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Orang Tua / Wali Murid</h4>
+          <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Orang Tua / Wali Murid</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Merasa tenang dan nyaman karena mendapat konfirmasi WhatsApp otomatis saat putra-putrinya telah tiba di lingkungan sekolah.
+            Merasa tenang dan nyaman karena mendapat konfirmasi WhatsApp otomatis saat putra-putrinya telah tiba di dalam lingkungan kelas.
           </p>
         </div>
+        <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-teal-700'>
+          Ketenangan Hati Setiap Pagi
+        </div>
+      </div>
 
-        <div class='p-5 rounded-2xl bg-white border border-slate-200 shadow-sm'>
-          <div class='w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-lg mb-3'>
+      <!-- Peserta Didik -->
+      <div class='light-card p-6 rounded-3xl bg-slate-50 border border-slate-200 flex flex-col justify-between group hover:border-purple-300'>
+        <div>
+          <div class='w-12 h-12 rounded-2xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl mb-4'>
             <i class='fa-solid fa-graduation-cap'></i>
           </div>
-          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Peserta Didik</h4>
+          <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Peserta Didik</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
             Pengalaman presensi modern yang cepat dan menyenangkan dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.
           </p>
         </div>
-
+        <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-purple-700'>
+          Disiplin Positif &amp; Menyenangkan
+        </div>
       </div>
+
     </div>
 
   </div>
 </section>
 
-<!-- DUKUNGAN JENJANG SEKOLAH -->
+<!-- SECTION 7: DUKUNGAN JENJANG SEKOLAH -->
 <section class='py-16 sm:py-20 bg-slate-50' id='jenjang'>
   <div class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'>
     <div class='text-center max-w-2xl mx-auto mb-12'>
@@ -957,7 +973,7 @@ def generate_body(is_xml=False):
   </div>
 </section>
 
-<!-- DOWNLOAD SECTION -->
+<!-- SECTION 8: DOWNLOAD SECTION -->
 <section class='py-16 sm:py-20 bg-gradient-to-b from-white via-sky-50/40 to-white' id='unduh'>
   <div class='max-w-4xl mx-auto px-4 sm:px-6 lg:px-8'>
     <div class='light-card rounded-3xl p-6 sm:p-10 bg-white border border-slate-200 shadow-lg'>
@@ -967,10 +983,10 @@ def generate_body(is_xml=False):
           <span>Unduh Aplikasi</span>
         </div>
         <h2 class='font-heading text-2xl sm:text-3xl font-black text-slate-900 tracking-tight mb-2.5'>
-          Unduh SISKEDIK
+          Unduh Installer SISKEDIK
         </h2>
         <p class='text-slate-600 text-xs sm:text-sm leading-relaxed'>
-          Paket instalasi resmi untuk sistem operasi Windows (x64).
+          Paket instalasi resmi untuk sistem operasi Windows (64-bit).
         </p>
       </div>
 
@@ -981,7 +997,7 @@ def generate_body(is_xml=False):
               <i class='fa-brands fa-google-drive'></i>
             </div>
             <div>
-              <h4 class='font-heading font-bold text-sm sm:text-base text-slate-900'>Installer SISKEDIK</h4>
+              <h4 class='font-heading font-bold text-sm sm:text-base text-slate-900'>Paket Lengkap SISKEDIK</h4>
               <p class='text-[11px] text-slate-500 font-mono'>Platform: Windows 10 / 11 (64-bit)</p>
               <div class='flex flex-wrap items-center justify-center sm:justify-start gap-3 mt-1.5 text-xs text-slate-600'>
                 <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Bebas Biaya Bulanan</span>
@@ -1015,7 +1031,7 @@ def generate_body(is_xml=False):
   </div>
 </section>
 
-<!-- FORM PEMESANAN WHATSAPP SECTION -->
+<!-- SECTION 9: FORM PEMESANAN WHATSAPP & FAQ -->
 <section class='py-16 sm:py-20 bg-white border-t border-slate-200' id='konsultasi'>
   <div class='max-w-3xl mx-auto px-4 sm:px-6 lg:px-8'>
     <div class='text-center max-w-xl mx-auto mb-10'>
@@ -1027,12 +1043,12 @@ def generate_body(is_xml=False):
         Konsultasi &amp; Pemesanan
       </h2>
       <p class='text-slate-600 text-xs sm:text-sm leading-relaxed'>
-        Lengkapi formulir berikut untuk informasi lisensi dan implementasi di sekolah Anda.
+        Lengkapi formulir berikut untuk informasi lisensi resmi dan pendampingan implementasi di sekolah Anda.
       </p>
     </div>
 
     <!-- Interactive Form -->
-    <div class='light-card rounded-2xl p-6 sm:p-8 bg-slate-50 border border-slate-200 shadow-md' id='form-konsultasi-section'>
+    <div class='light-card rounded-2xl p-6 sm:p-8 bg-slate-50 border border-slate-200 shadow-md mb-16' id='form-konsultasi-section'>
       <form class='space-y-4' id='order-form'>
         <div class='grid grid-cols-1 sm:grid-cols-2 gap-4'>
           <div>
@@ -1088,78 +1104,74 @@ def generate_body(is_xml=False):
         </button>
       </form>
     </div>
-  </div>
-</section>
 
-<!-- FAQ SECTION -->
-<section class='py-16 sm:py-20 bg-slate-50 border-t border-slate-200' id='faq'>
-  <div class='max-w-3xl mx-auto px-4 sm:px-6 lg:px-8'>
-    <div class='text-center max-w-xl mx-auto mb-10'>
-      <div class='inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-mono uppercase tracking-wider mb-2.5'>
-        <i class='fa-solid fa-circle-question'></i>
-        <span>Tanya Jawab</span>
+    <!-- FAQ SECTION -->
+    <div id='faq'>
+      <div class='text-center max-w-xl mx-auto mb-8'>
+        <div class='inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-200 text-slate-800 text-xs font-mono uppercase tracking-wider mb-2.5'>
+          <i class='fa-solid fa-circle-question'></i>
+          <span>Tanya Jawab</span>
+        </div>
+        <h3 class='font-heading text-xl sm:text-2xl font-bold text-slate-900'>
+          Pertanyaan Umum (FAQ)
+        </h3>
       </div>
-      <h2 class='font-heading text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2.5'>
-        Pertanyaan Umum
-      </h2>
-      <p class='text-slate-600 text-xs sm:text-sm leading-relaxed'>
-        Informasi seputar penggunaan, infrastruktur jaringan, dan lisensi.
-      </p>
+
+      <div class='space-y-3.5'>
+        
+        <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
+          <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
+            <span>Apakah presensi wajah membutuhkan akses internet?</span>
+            <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
+          </button>
+          <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
+            Tidak. Sistem pengenalan wajah AI beroperasi sepenuhnya secara offline di komputer lokal tanpa transmisi data wajah ke internet.
+          </div>
+        </div>
+
+        <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
+          <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
+            <span>Bagaimana akses smartphone guru dan siswa dilakukan?</span>
+            <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
+          </button>
+          <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
+            Akses dilakukan melalui peramban web pada smartphone yang terhubung ke jaringan WiFi atau Hotspot lokal server tanpa instalasi aplikasi tambahan.
+          </div>
+        </div>
+
+        <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
+          <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
+            <span>Bagaimana jika sekolah belum memiliki router WiFi?</span>
+            <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
+          </button>
+          <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
+            Komputer server dapat mengaktifkan fitur Hotspot Portable bawaan langsung dari aplikasi untuk menyediakan akses nirkabel mandiri bagi perangkat di sekitar.
+          </div>
+        </div>
+
+        <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
+          <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
+            <span>Apakah pengiriman notifikasi WhatsApp massal aman dari pemblokiran?</span>
+            <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
+          </button>
+          <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
+            Aman. Antrean pesan diproses secara dinamis dengan interval 3 hingga 7 detik per pengiriman untuk menjaga reputasi dan keamanan akun WhatsApp sekolah.
+          </div>
+        </div>
+
+        <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
+          <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
+            <span>Apakah data sekolah aman saat dilakukan pembaruan sistem?</span>
+            <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
+          </button>
+          <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
+            Sangat aman. Database SQLite, foto wajah, dan logo tersimpan di direktori persisten khusus yang tidak terhapus saat pembaruan aplikasi.
+          </div>
+        </div>
+
+      </div>
     </div>
 
-    <div class='space-y-3.5'>
-      
-      <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
-        <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
-          <span>Apakah presensi wajah membutuhkan akses internet?</span>
-          <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
-        </button>
-        <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
-          Tidak. Sistem pengenalan wajah AI beroperasi sepenuhnya secara offline di komputer lokal tanpa transmisi data wajah ke internet.
-        </div>
-      </div>
-
-      <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
-        <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
-          <span>Bagaimana akses smartphone guru dan siswa dilakukan?</span>
-          <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
-        </button>
-        <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
-          Akses dilakukan melalui peramban web pada smartphone yang terhubung ke jaringan WiFi atau Hotspot lokal server tanpa instalasi aplikasi tambahan.
-        </div>
-      </div>
-
-      <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
-        <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
-          <span>Bagaimana jika sekolah tidak memiliki infrastruktur router WiFi?</span>
-          <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
-        </button>
-        <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
-          Komputer server dapat mengaktifkan fitur Hotspot Portable bawaan langsung dari aplikasi untuk menyediakan akses mandiri bagi perangkat di sekitar.
-        </div>
-      </div>
-
-      <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
-        <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
-          <span>Apakah pengiriman notifikasi WhatsApp massal aman dari pemblokiran?</span>
-          <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
-        </button>
-        <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
-          Aman. Antrean pesan diproses secara dinamis dengan interval 3 hingga 7 detik per pengiriman untuk menjaga keamanan akun WhatsApp sekolah.
-        </div>
-      </div>
-
-      <div class='light-card rounded-xl bg-white border border-slate-200 overflow-hidden'>
-        <button class='faq-toggle w-full px-5 py-3.5 text-left flex items-center justify-between font-heading font-bold text-slate-900 text-sm focus:outline-none'>
-          <span>Apakah data sekolah aman saat dilakukan pembaruan sistem?</span>
-          <i class='fa-solid fa-chevron-down faq-icon text-slate-400 text-xs transition-transform duration-300'></i>
-        </button>
-        <div class='faq-content hidden px-5 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-2.5'>
-          Sangat aman. Database SQLite, foto wajah, dan logo tersimpan di direktori persisten khusus yang tidak terhapus saat pembaruan aplikasi.
-        </div>
-      </div>
-
-    </div>
   </div>
 </section>
 
@@ -1179,7 +1191,7 @@ def generate_body(is_xml=False):
           </div>
         </div>
         <p class='text-xs text-slate-400 max-w-md leading-relaxed mb-3'>
-          Sistem kehadiran peserta didik berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berformat resmi siap cetak.
+          Sistem presensi cerdas peserta didik berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berformat resmi siap cetak.
         </p>
         <p class='text-[11px] text-slate-500 font-mono'>
           📍 WanDrone APP • Palembang, Indonesia
@@ -1189,10 +1201,11 @@ def generate_body(is_xml=False):
       <div>
         <h4 class='font-heading font-bold text-xs text-white mb-3.5 uppercase tracking-wider'>Navigasi</h4>
         <ul class='space-y-2 text-xs text-slate-400'>
-          <li><a class='hover:text-sky-400 transition-colors' href='#showcase'>Antarmuka</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='#cara-kerja'>Alur Kerja</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='#kemudahan'>Kemudahan</a></li>
-          <li><a class='hover:text-sky-400 transition-colors' href='#jenjang'>Jenjang Pendidikan</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#masalah'>Kenyataan Sekolah</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#fitur'>Fitur Unggulan</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#kisah'>Alur Pagi</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#perbandingan'>Sebelum vs Sesudah</a></li>
+          <li><a class='hover:text-sky-400 transition-colors' href='#manfaat'>Manfaat</a></li>
           <li><a class='hover:text-sky-400 transition-colors' href='{DOWNLOAD_URL}' target='_blank'>Unduh Aplikasi</a></li>
         </ul>
       </div>
@@ -1358,8 +1371,10 @@ review_html_template = """<!DOCTYPE html>
   </style>
 </head>
 <body class="bg-slate-50 text-slate-700 antialiased selection:bg-sky-100 selection:text-sky-900 pb-20 lg:pb-0">
+
 __BODY_CONTENT__
 
+<!-- JavaScript Logic -->
 <script>
   const CONFIG = {
     WHATSAPP_NUMBER: '__WA_NUMBER__',
@@ -1462,13 +1477,10 @@ blogger_xml_template = """<?xml version="1.0" encoding="UTF-8" ?>
   <meta charset='UTF-8'/>
   <meta content='width=device-width, initial-scale=1.0, maximum-scale=5.0' name='viewport'/>
   <title><data:blog.pageTitle/></title>
-  <meta content='SISKEDIK - Sistem Kehadiran Peserta Didik by WanDrone APP. Sistem presensi cerdas sekolah dengan pengenalan wajah AI offline, notifikasi WhatsApp real-time ke orang tua, dan rekapitulasi matriks 1-31 hari berformat kop resmi.' name='description'/>
-  <meta content='siskedik, absensi wajah sekolah, aplikasi presensi siswa, wandrone app, absen whatsapp sekolah, rekap absensi resmi' name='keywords'/>
-
-  <!-- Open Graph -->
+  <meta content='Sistem presensi cerdas sekolah berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berformat resmi siap cetak.' name='description'/>
+  <meta content='summary_large_image' name='twitter:card'/>
   <meta content='SISKEDIK — Sistem Kehadiran Peserta Didik' property='og:title'/>
-  <meta content='Presensi Wajah AI Offline, Notifikasi WhatsApp Ortu, Portal WiFi Lokal, dan Rekapitulasi Kop Surat Resmi Sekolah.' property='og:description'/>
-  <meta content='website' property='og:type'/>
+  <meta content='Sistem presensi cerdas sekolah berbasis pengenalan wajah AI offline, notifikasi instan orang tua via WhatsApp, dan rekapitulasi otomatis berformat resmi siap cetak.' property='og:description'/>
 
   <!-- Google Fonts -->
   <link href='https://fonts.googleapis.com' rel='preconnect'/>
@@ -1692,7 +1704,7 @@ with open(base_dir / "siskedik_blogger_theme.xml", "w", encoding="utf-8") as f:
 print("[OK] siskedik_blogger_theme.xml generated successfully!")
 
 # ------------------------------------------------------------------------------
-# 3. Output Backup_Informasi_Web_SISKEDIK.docx (Professional & Concise)
+# 3. Output Backup_Informasi_Web_SISKEDIK.docx (Emotional, Structured & Comprehensive)
 # ------------------------------------------------------------------------------
 print("[*] Generating Backup_Informasi_Web_SISKEDIK.docx...")
 
@@ -1816,10 +1828,10 @@ def add_callout(text, title="INFORMASI:"):
 add_title("DOKUMENTASI PRODUK SISKEDIK")
 add_subtitle("Sistem Kehadiran Peserta Didik by WanDrone APP\nDokumentasi Informasi Halaman Web (https://siskedik.blogspot.com)")
 
-# Section 1
-add_heading_1("1. Gambaran Umum Produk")
-add_paragraph(" adalah sistem presensi cerdas terintegrasi untuk instansi pendidikan (PAUD/TAUD, SD/MI, SMP/MTs, SMA/SMK/MA).", "SISKEDIK (Sistem Kehadiran Peserta Didik)")
-add_paragraph("Sistem beroperasi pada server lokal komputer sekolah dan memancarkan portal web terpadu ke smartphone guru serta siswa melalui jaringan lokal tanpa instalasi aplikasi klien (Zero-Install Architecture).")
+# Section 1: Nilai & Visi
+add_heading_1("1. Gambaran Umum & Nilai Emosional Produk")
+add_paragraph(" adalah sistem presensi cerdas mandiri yang dibangun untuk mengatasi kecemasan orang tua dan membebaskan guru dari rutinitas administratif manual.", "SISKEDIK (Sistem Kehadiran Peserta Didik)")
+add_paragraph("Fokus utama SISKEDIK adalah memberikan kepastian waktu tiba anak secara instan ke ponsel orang tua via WhatsApp, menghadirkan presensi wajah kilat berbalut sapaan suara ramah di ruang kelas, dan menghasilkan rekapitulasi matriks 1–31 hari berformat resmi tanpa ketergantungan koneksi internet.")
 
 table = doc.add_table(rows=5, cols=2)
 table.alignment = WD_TABLE_ALIGNMENT.CENTER
@@ -1844,126 +1856,63 @@ for i, (k, v) in enumerate(items):
 
 doc.add_paragraph().paragraph_format.space_after = Pt(6)
 
-# Section 2
-add_heading_1("2. Fitur Utama Sistem")
+# Section 2: Beban Sekolah
+add_heading_1("2. Tiga Beban Nyata Sekolah Hari Ini (Pain Points)")
+add_paragraph("Metode presensi lama terbukti menguras energi warga sekolah:")
+add_bullet("Kecemasan Orang Tua Tanpa Kabar: Orang tua melepas anak berangkat dari rumah dengan rasa was-was. Ketiadaan kabar membuat ayah dan ibu cemas sepanjang hari apakah anak sampai di kelas atau membolos.")
+add_bullet("Waktu Mengajar Guru Tersita: 15 menit pertama di kelas habis hanya untuk memanggil 35 siswa satu per satu. Di akhir semester, guru dan staf TU harus lembur berhari-hari menghitung rekap kehadiran untuk buku rapor.")
+add_bullet("Jeratan Biaya Bulanan & Alat Macet: Mesin fingerprint sering error membaca jari yang kotor atau basah sehingga memicu antrean. Sementara platform cloud terus menarik biaya sewa bulanan per siswa yang membebani kas sekolah.")
 
-add_heading_2("2.1. Presensi Wajah AI Offline")
-add_bullet("Deteksi dan pengenalan wajah berkecepatan tinggi (< 1 detik) dengan embedding deep learning 128 dimensi.")
-add_bullet("Beroperasi 100% offline tanpa ketergantungan koneksi internet.")
-add_bullet("Mendukung kamera webcam internal, USB eksternal, atau kamera nirkabel (DroidCam/OBS).")
-add_bullet("Umpan balik audio sapaan otomatis (.NET Native Speech) saat kehadiran terverifikasi.")
+# Section 3: Fitur Utama
+add_heading_1("3. Solusi & Fitur Unggulan Sistem")
 
-add_heading_2("2.2. WhatsApp Gateway Terpadu")
-add_bullet("Pengiriman pesan otomatis ke nomor wali murid saat siswa hadir maupun pulang.")
-add_bullet("Sistem antrean dinamis (3–7 detik per pesan) untuk menjaga keamanan nomor dari pemblokiran.")
-add_bullet("Format pesan mendukung variabel nama, kelas, status, jam, tanggal, dan nama instansi.")
-add_bullet("Fitur siaran pengumuman massal ke seluruh kontak atau per rombel.")
+add_heading_2("3.1. Presensi Wajah AI & Sapaan Audio Ramah")
+add_bullet("Deteksi biometrik wajah berkecepatan tinggi (< 1 detik) dengan akurasi 99,4% secara 100% offline.")
+add_bullet("Umpan balik audio bersuara menyebutkan nama siswa secara personal saat kehadiran tercatat.")
+add_bullet("Operasional langsung di ruang kelas melalui Portal Kelas tanpa sentuhan fisik (higienis).")
 
-add_heading_2("2.3. Portal Jaringan & Poster Dual QR")
-add_bullet("Akses langsung via peramban smartphone tanpa perlu unduh aplikasi tambahan.")
-add_bullet("Deteksi otomatis status jaringan lokal komputer dan alamat IP server.")
-add_bullet("Dukungan Hotspot Portable mandiri untuk kemandirian akses di lokasi tanpa router.")
-add_bullet("Cetak poster panduan A4 dengan Dual QR Code (koneksi WiFi otomatis & link portal).")
+add_heading_2("3.2. WhatsApp Gateway Terpadu & Antrean Aman")
+add_bullet("Pengiriman pesan otomatis ke nomor ponsel wali murid saat siswa hadir maupun pulang.")
+add_bullet("Algoritma antrean dinamis (3–7 detik per pesan) untuk menjaga keamanan nomor dari risiko blokir.")
+add_bullet("Format pesan memuat rincian nama siswa, jam tiba, status kedisiplinan, dan identitas sekolah.")
 
-add_heading_2("2.4. Portal Berbasis Peran (Multi-Role)")
-add_bullet("Portal Kelas: Guru dan wali kelas dapat melakukan presensi dan rekapitulasi rombel.")
-add_bullet("Portal Siswa: Pengecekan riwayat kehadiran mandiri menggunakan NISN dan tanggal lahir.")
-add_bullet("Portal Guru: Akses administrasi dan profil tenaga pendidik.")
+add_heading_2("3.3. Rekapitulasi Matriks 1–31 Hari & Cetak Resmi")
+add_bullet("Rekap harian, matriks kalender 1–31 hari bulanan, dan evaluasi semester siap dicetak dalam 1-klik.")
+add_bullet("Format cetak dilengkapi kop surat resmi instansi dan kolom pengesahan pimpinan sekolah.")
 
-add_heading_2("2.5. Rekapitulasi 3-in-1 & Cetak Resmi")
-add_bullet("Rekap Harian: Rangkuman jam datang, pulang, dan status kehadiran lengkap.")
-add_bullet("Rekap Bulanan Matriks: Tabel kalender 1–31 hari dengan indikator kehadiran dan persentase otomatis.")
-add_bullet("Rekap Semester: Rangkuman evaluasi kehadiran satu semester penuh.")
-add_bullet("Format Cetak Resmi: Dilengkapi kop surat resmi instansi dan kolom tanda tangan pimpinan lembaga.")
+add_heading_2("3.4. Portal Mandiri Tanpa Install (Poster Dual QR)")
+add_bullet("Akses langsung via browser smartphone tanpa perlu mengunduh aplikasi tambahan yang memakan memori HP.")
+add_bullet("Cetak poster panduan A4 dengan Dual QR Code: satu QR untuk auto-connect WiFi dan satu QR untuk membuka portal.")
 
-add_heading_2("2.6. Manajemen Data Master")
-add_bullet("Profil Lembaga: Pengaturan identitas resmi, penomoran Kepala Sekolah (NIP/NIK), dan logo instansi.")
-add_bullet("Dukungan Multi-Jenjang: PAUD/TAUD, SD/MI, SMP/MTs, dan SMA/SMK/MA.")
-add_bullet("Impor & Ekspor Excel: Pemrosesan data siswa dan staf dalam jumlah besar secara efisien.")
-add_bullet("Struktur Kelas: Penugasan wali kelas dan mutasi kenaikan rombel.")
+add_heading_2("3.5. Impor Massal Data Siswa via Excel")
+add_bullet("Dukungan penuh lembar kerja Excel standar (.xlsx) untuk pendaftaran ratusan siswa dan guru sekaligus.")
+add_bullet("Proses impor selesai dalam hitungan detik tanpa perlu pengetikan manual satu per satu.")
 
-add_heading_2("2.7. Keamanan & Kedaulatan Data")
-add_bullet("Database SQLite WAL mode yang andal menangani konkurensi multi-perangkat.")
-add_bullet("Struktur folder terisolasi yang terlindung dari risiko tertimpa saat pembaruan.")
-add_bullet("Pencadangan data terpadu (arsip ZIP mandiri dan integrasi Google Drive).")
-add_bullet("Lisensi resmi WanDrone APP terikat identitas perangkat keras (Hardware ID).")
+add_heading_2("3.6. Server Mandiri 100% Offline & Kedaulatan Data")
+add_bullet("Database SQLite lokal berkecepatan tinggi tanpa transmisi data ke server pihak ketiga.")
+add_bullet("Pencadangan arsip ZIP mandiri dan sistem lisensi resmi terikat perangkat keras (Hardware ID).")
 
-add_callout(
-    "Seluruh data kehadiran, foto wajah, dan basis data tersimpan pada perangkat server sekolah Anda tanpa transfer data ke server pihak ketiga.",
-    "KEAMANAN DATA"
-)
+# Section 4: Kisah Pagi
+add_heading_1("4. Alur Kisah Pagi di Sekolah (Storyline Workflow)")
+add_paragraph("Alur harian SISKEDIK dirancang mengalir penuh kepastian:")
+add_bullet("Pukul 06:45 WIB: Siswa tiba di ruang kelas dan berdiri sejenak di depan kamera portal kelas.")
+add_bullet("Pukul 06:45:01 WIB: Speaker kelas menyapa hangat: 'Selamat pagi Ahmad Fauzi! Kehadiran tercatat.' Siswa merasa senang dan dihargai.")
+add_bullet("Pukul 06:45:03 WIB: Ponsel ibu di rumah/kantor bergetar menerima notifikasi WhatsApp resmi: 'Alhamdulillah, Ahmad telah tiba di kelas tepat waktu.' Hati orang tua tenang.")
+add_bullet("Pukul 07:00 WIB: Guru membuka peramban ponsel, melihat seluruh siswa telah hadir lengkap tanpa lembaran kertas, dan langsung memulai pembelajaran.")
+add_bullet("Akhir Semester: Matriks kalender kehadiran terakumulasi 100% otomatis dan langsung dicetak ber-kop resmi tanpa lembur.")
 
-# Section 3: Alur Kerja Sistem
-add_heading_1("3. Alur Kerja Sistem SISKEDIK")
-add_paragraph("SISKEDIK dirancang dengan alur kerja terstruktur yang memudahkan implementasi awal hingga rutinitas operasional harian sekolah:")
-
-add_heading_2("Tahap 1: Setup & Impor Data Excel")
-add_bullet("Instalasi aplikasi pada komputer atau laptop server sekolah.")
-add_bullet("Pengisian profil instansi, logo sekolah, serta konfigurasi jam batas kehadiran dan kepulangan.")
-add_bullet("Impor massal data siswa dan staf guru menggunakan format lembar kerja Excel siap pakai.")
-
-add_heading_2("Tahap 2: Perekaman Wajah AI (Registrasi Sekali)")
-add_bullet("Pengambilan sampel wajah peserta didik langsung di depan kamera webcam.")
-add_bullet("Algoritma AI mengekstrak ciri biometrik wajah menjadi representasi embedding matematika secara lokal.")
-add_bullet("Proses pendaftaran hanya memakan waktu 3–5 detik per siswa dan tersimpan secara offline.")
-
-add_heading_2("Tahap 3: Presensi Harian Kilat & Audio Konfirmasi")
-add_bullet("Siswa melakukan presensi langsung di ruang kelas masing-masing melalui Portal Kelas yang terhubung ke jaringan lokal sekolah.")
-add_bullet("Wajah teridentifikasi secara instan (< 1 detik) tanpa memerlukan sentuhan fisik (touchless).")
-add_bullet("Sistem memutar audio sapaan ramah otomatis menyebutkan nama siswa dan mengonfirmasi waktu hadir.")
-
-add_heading_2("Tahap 4: Notifikasi Otomatis WhatsApp ke Wali Murid")
-add_bullet("WhatsApp Gateway sekolah secara otomatis mengirimkan pemberitahuan kehadiran ke ponsel orang tua.")
-add_bullet("Pesan memuat rincian nama siswa, jam tiba, status kedisiplinan, dan identitas sekolah.")
-add_bullet("Dilengkapi jeda antrean dinamis (3–7 detik) untuk menjaga keamanan nomor dari pemblokiran.")
-
-add_heading_2("Tahap 5: Rekapitulasi Otomatis & Cetak Ber-Kop Resmi")
-add_bullet("Wali kelas dan guru dapat memantau status kehadiran rombel melalui portal peramban HP.")
-add_bullet("Laporan harian, matriks 1–31 hari bulanan, dan evaluasi semester siap dicetak dalam 1-klik.")
-add_bullet("Format laporan telah dilengkapi kop surat resmi instansi dan kolom pengesahan pimpinan.")
-
-doc.add_paragraph().paragraph_format.space_after = Pt(4)
-
-# Section 3.2: Simulasi Alur Nyata
-add_heading_2("3.2. Simulasi Alur Nyata di Sekolah (Contoh Skenario Pagi)")
-add_paragraph("Untuk memberikan gambaran nyata operasional sistem, berikut skenario saat siswa melakukan presensi di kelas:")
-
-add_bullet("Siswa (misal: Ahmad Fauzi, Kelas VIII-A) melakukan presensi langsung di ruang kelas melalui Portal Kelas di depan kamera perangkat kelas pada pukul 06.45 WIB. Wajah langsung teridentifikasi dalam waktu kurang dari 1 detik dengan akurasi 99,4%. Perangkat kelas secara otomatis memutar sapaan audio: 'Selamat pagi Ahmad Fauzi, kehadiran Anda telah tercatat'.", "Langkah 1 (Presensi di Portal Kelas): ")
-
-add_bullet("WhatsApp Gateway sekolah secara otomatis mengirimkan notifikasi ke nomor ponsel orang tua siswa secara instan:", "Langkah 2 (Notifikasi WhatsApp ke Wali): ")
-
-add_callout(
-    "PEMBERITAHUAN KEHADIRAN SISWA\n"
-    "Yth. Bapak/Ibu Wali Murid dari Ahmad Fauzi,\n\n"
-    "Alhamdulillah, putra/putri Anda telah tiba di sekolah dengan data sebagai berikut:\n"
-    "• Tanggal : Senin, 05 Okt 2026\n"
-    "• Waktu   : 06:45:12 WIB\n"
-    "• Kelas   : Kelas VIII-A\n"
-    "• Status  : HADIR (TEPAT WAKTU)\n\n"
-    "Terima kasih atas kerja sama Bapak/Ibu dalam mendukung kedisiplinan putra/putri kita.\n"
-    "— SMP BINA INSANI MANDIRI",
-    "CONTOH PESAN WHATSAPP"
-)
-
-add_bullet("Status kehadiran siswa seketika berubah menjadi 'Hadir' pada portal wali kelas di smartphone dan dashboard server sekolah. Rekapitulasi harian terakumulasi 100% otomatis tanpa ada guru yang perlu memanggil nama satu per satu di kelas. Di akhir bulan, matriks kalender 1–31 hari langsung siap dicetak ber-kop resmi.", "Langkah 3 (Rekapitulasi Otomatis): ")
-
-doc.add_paragraph().paragraph_format.space_after = Pt(6)
-
-# Section 4: Kemudahan-Kemudahan yang Diberikan
-add_heading_1("4. Kemudahan & Solusi Nyata yang Diberikan")
-add_paragraph("SISKEDIK menghadirkan nilai tambah dan efisiensi menyeluruh dibandingkan metode presensi konvensional:")
-
-add_heading_2("4.1. Perbandingan Sebelum vs Sesudah SISKEDIK")
+# Section 5: Perbandingan
+add_heading_1("5. Perbandingan Nyata Sebelum vs Sesudah SISKEDIK")
 table_comp = doc.add_table(rows=6, cols=3)
 table_comp.alignment = WD_TABLE_ALIGNMENT.CENTER
 table_comp.style = 'Table Grid'
 comp_data = [
-    ("Aspek Operasional", "Sistem Konvensional / Fingerprint Lama", "Dengan SISKEDIK"),
-    ("Kecepatan & Higienitas", "Antrean lambat, sentuhan fisik, sering gagal saat jari kotor/basah.", "Presensi wajah tanpa sentuh (< 1 detik), cepat dan higienis."),
-    ("Administrasi Guru", "Guru sibuk memanggil dan mencatat manual di buku setiap pagi.", "Presensi otomatis terdata, guru fokus penuh pada pembelajaran."),
+    ("Aspek Operasional", "Sistem Konvensional / Fingerprint Lama", "Bersama SISKEDIK"),
+    ("Kecepatan & Higienitas", "Antrean lambat, sentuhan fisik, sering error saat jari kotor/basah.", "Presensi wajah tanpa sentuh (< 1 detik), cepat dan higienis."),
+    ("Waktu Guru", "Guru sibuk memanggil dan mencatat manual di buku setiap pagi.", "Presensi otomatis terdata di HP, guru fokus penuh mengajar."),
     ("Informasi Orang Tua", "Wali murid cemas, tidak ada kepastian kabar kedatangan anak.", "Notifikasi WhatsApp otomatis terkirim langsung ke HP orang tua."),
     ("Rekapitulasi Bulanan", "Staf TU lembur berhari-hari menghitung kehadiran untuk rapor.", "Rekap 1–31 hari dan semester ber-kop resmi otomatis terbit 1-klik."),
-    ("Biaya Operasional", "Tarif langganan cloud per siswa yang membebani kas sekolah.", "Investasi server lokal mandiri tanpa biaya langganan bulanan.")
+    ("Biaya Operasional", "Tarif sewa awan bulanan per siswa yang membebani kas sekolah.", "Investasi server lokal mandiri tanpa biaya langganan bulanan.")
 ]
 for i, row in enumerate(comp_data):
     for j, val in enumerate(row):
@@ -1977,61 +1926,31 @@ for i, row in enumerate(comp_data):
 
 doc.add_paragraph().paragraph_format.space_after = Pt(6)
 
-add_heading_2("4.2. Kemudahan Input Data Siswa & Guru (Impor Excel 1-Klik)")
-add_paragraph("Banyak sekolah khawatir kesulitan saat memasukkan data ratusan siswa ke sistem baru. Di SISKEDIK, proses ini dirancang sangat mudah dan cepat:")
-add_bullet("Tidak Perlu Ketik Ulang Satu per Satu: Cukup unduh template Excel standar yang disediakan SISKEDIK.")
-add_bullet("Salin dari Data Sekolah yang Sudah Ada: Kolom NISN, Nama Lengkap, Rombel/Kelas, dan Nomor WhatsApp Orang Tua tinggal disalin (copy-paste) dari file buku induk siswa sekolah Anda.")
-add_bullet("Impor Sekali Klik: Unggah file lembar kerja Excel ke aplikasi, dalam hitungan detik ratusan data siswa, guru, dan rombel langsung terdaftar rapi di basis data SQLite.")
-add_bullet("Perekaman Wajah Sekali Sesi: Siswa cukup bergiliran di depan webcam selama 3–5 detik per anak. AI secara otomatis mengekstrak dan menyimpan data biometrik secara lokal.")
-add_bullet("Formulir Siswa Baru / Pindahan: Tersedia menu form manual yang sederhana bila ada penambahan murid baru di tengah semester.")
-
-add_heading_2("4.3. Kemudahan Nyata Berdasarkan Peran Pengguna")
-add_bullet("Bagi Kepala Sekolah & Yayasan: Kedisiplinan terpantau transparan, citra sekolah digital meningkat, dan hemat anggaran operasional.")
-add_bullet("Bagi Guru & Wali Kelas: Bebas dari beban administratif mencatat dan menghitung rekap bulanan; pemantauan rombel via HP.")
+# Section 6: Manfaat 4 Pilar
+add_heading_1("6. Manfaat Nyata untuk 4 Pilar Sekolah")
+add_bullet("Bagi Kepala Sekolah & Yayasan: Kedisiplinan terpantau transparan, citra sekolah digital meningkat, dan hemat anggaran operasional jangka panjang.")
+add_bullet("Bagi Guru & Wali Kelas: Bebas dari beban administratif mencatat dan menghitung rekap bulanan; pemantauan rombel praktis via smartphone.")
 add_bullet("Bagi Orang Tua / Wali Murid: Ketenangan batin karena mendapat konfirmasi WhatsApp otomatis waktu kedatangan dan kepulangan anak.")
-add_bullet("Bagi Siswa: Pengalaman presensi menyenangkan dengan teknologi AI, sapaan audio nama sendiri, dan portal mandiri via NISN.")
+add_bullet("Bagi Peserta Didik: Pengalaman presensi modern yang menyenangkan dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.")
 
-doc.add_paragraph().paragraph_format.space_after = Pt(6)
-
-# Section 5: Spesifikasi Teknis
-add_heading_1("5. Spesifikasi Teknis")
+# Section 7: Spesifikasi Teknis
+add_heading_1("7. Spesifikasi Teknis")
 add_bullet("Sistem Operasi: Windows 10 / Windows 11 (64-bit).", "OS Server: ")
 add_bullet("Minimal Intel Celeron / Core i3 / AMD Ryzen, RAM 4 GB, kapasitas disk 2 GB.", "Perangkat Server: ")
 add_bullet("Webcam internal atau Webcam USB eksternal 720p / 1080p.", "Kamera: ")
-add_bullet("Router WiFi lokal atau Hotspot internal komputer.", "Jaringan: ")
-add_bullet("Peramban standar (Chrome, Edge, Safari) pada perangkat Android, iOS, atau PC.", "Klien Karyawan & Siswa: ")
+add_bullet("Router WiFi lokal atau Hotspot internal komputer server.", "Jaringan: ")
+add_bullet("Peramban standar (Chrome, Edge, Safari) pada smartphone Android, iOS, atau laptop.", "Klien Guru & Siswa: ")
 
-# Section 6: Kredensial Bawaan Sistem
-add_heading_1("6. Kredensial Bawaan Sistem")
-table_acc = doc.add_table(rows=4, cols=3)
-table_acc.alignment = WD_TABLE_ALIGNMENT.CENTER
-table_acc.style = 'Table Grid'
-acc_data = [
-    ("Peran", "Username", "Password Default"),
-    ("Administrator", "admin", "admin123"),
-    ("Portal Guru", "NIP / Nama Guru", "123456"),
-    ("Portal Siswa", "Nomor NISN Siswa", "Tanggal Lahir (YYYY-MM-DD)")
-]
-for i, row in enumerate(acc_data):
-    for j, val in enumerate(row):
-        c = table_acc.cell(i, j)
-        c.paragraphs[0].text = val
-        if i == 0:
-            c.paragraphs[0].runs[0].font.bold = True
-
-doc.add_paragraph().paragraph_format.space_after = Pt(8)
-
-# Section 7: Tanya Jawab (FAQ)
-add_heading_1("7. Tanya Jawab (FAQ)")
-
+# Section 8: FAQ
+add_heading_1("8. Pertanyaan Umum (FAQ)")
 add_paragraph("Q: Apakah presensi wajah membutuhkan akses internet?", bold_prefix="")
-add_paragraph("A: Tidak. Sistem beroperasi 100% secara offline di komputer lokal.", italic=True)
+add_paragraph("A: Tidak. Sistem pengenalan wajah AI beroperasi 100% secara offline di komputer lokal sekolah.", italic=True)
 
 add_paragraph("Q: Bagaimana siswa dan guru mengakses portal?", bold_prefix="")
-add_paragraph("A: Melalui peramban web pada ponsel cerdas yang terhubung ke jaringan lokal server tanpa perlu instalasi aplikasi.", italic=True)
+add_paragraph("A: Cukup membuka peramban web pada smartphone yang terhubung ke jaringan lokal server tanpa perlu instalasi aplikasi.", italic=True)
 
-add_paragraph("Q: Apakah nomor WhatsApp pengirim aman?", bold_prefix="")
-add_paragraph("A: Aman. Pengiriman pesan diatur dengan jeda dinamis 3-7 detik per pesan.", italic=True)
+add_paragraph("Q: Apakah pengiriman notifikasi WhatsApp aman?", bold_prefix="")
+add_paragraph("A: Aman. Pengiriman pesan diatur dengan antrean jeda dinamis 3-7 detik per pesan untuk menjaga keamanan nomor sekolah.", italic=True)
 
 add_paragraph("Q: Bagaimana cara pemesanan dan aktivasi lisensi?", bold_prefix="")
 add_paragraph("A: Hubungi WhatsApp WanDrone APP di nomor 0851-7500-9498 untuk aktivasi lisensi resmi dan pendampingan implementasi.", italic=True)

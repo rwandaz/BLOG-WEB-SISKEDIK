@@ -428,14 +428,14 @@
     
     <div class='text-center max-w-3xl mx-auto mb-16'>
       <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100 text-sky-800 text-xs font-mono uppercase tracking-wider mb-3'>
-        <i class='fa-solid fa-wand-magic-sparkles'></i>
-        <span>Solusi Cerdas SISKEDIK</span>
+        <i class='fa-solid fa-layer-group'></i>
+        <span>Fitur Utama SISKEDIK</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Bagaimana SISKEDIK Mengubah Suasana Sekolah Menjadi Nyaman &amp; Modern
+        Alur Kerja &amp; Kemudahan Fitur SISKEDIK
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        Setiap fitur dirancang khusus untuk memecahkan beban harian sekolah dengan teknologi yang ringan, bersahabat, dan dapat diandalkan.
+        Setiap fitur dirancang untuk mempermudah presensi harian sekolah dengan sistem yang praktis dan mandiri.
       </p>
     </div>
 
@@ -456,7 +456,7 @@
               <div class='w-20 h-20 rounded-2xl border-2 border-emerald-400 bg-slate-800/80 flex items-center justify-center relative mb-2 shadow-lg shadow-emerald-500/20'>
                 <i class='fa-solid fa-user text-3xl text-slate-300'></i>
                 <span class='absolute -bottom-2.5 bg-emerald-600 text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow'>
-                  Akurasi 99.4%
+                  Presensi Cepat
                 </span>
               </div>
               <div class='font-heading font-bold text-sm text-white mt-1'>Ahmad Fauzi</div>
@@ -690,14 +690,14 @@
     
     <div class='text-center max-w-3xl mx-auto mb-16'>
       <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-mono uppercase tracking-wider mb-3'>
-        <i class='fa-solid fa-sun'></i>
-        <span>Kisah Pagi Penuh Senyuman</span>
+        <i class='fa-solid fa-clock'></i>
+        <span>Alur Pagi di Sekolah</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Dari Langkah Siswa di Kelas Hingga Senyuman Orang Tua di Rumah
+        Dari Kehadiran Siswa di Kelas Hingga Notifikasi ke Orang Tua
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        Lihat bagaimana rutinitas pagi di sekolah Anda berubah menjadi momen yang tenang, tertib, dan membahagiakan.
+        Alur terpadu yang menghubungkan kehadiran di kelas dengan informasi orang tua secara tertib dan efisien.
       </p>
     </div>
 
@@ -732,13 +732,13 @@
             </span>
             <span class='text-[10px] font-mono text-sky-600 font-bold'>+1 Detik</span>
           </div>
-          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Sapaan Ramah Suara</h4>
+          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Sapaan Suara</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Speaker kelas menyapa hangat menyebut nama siswa. Siswa tersenyum senang dan termotivasi belajar.
+            Speaker kelas memutar sapaan audio nama siswa sebagai tanda kehadiran telah tercatat.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[10px] font-semibold text-sky-700'>
-          <i class='fa-solid fa-volume-high mr-1'></i> Anak Merasa Dihargai
+          <i class='fa-solid fa-volume-high mr-1'></i> Konfirmasi Suara
         </div>
       </div>
 
@@ -910,10 +910,10 @@
         <span>Dampak Nyata</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Kebahagiaan dan Kemudahan untuk Seluruh Warga Sekolah
+        Kemudahan untuk Setiap Pihak di Sekolah
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        SISKEDIK dirancang bukan hanya sebagai perangkat lunak, melainkan sebagai jembatan kenyamanan antara sekolah, guru, orang tua, dan murid.
+        SISKEDIK membantu menyelaraskan kebutuhan pihak sekolah, guru, orang tua, dan murid secara praktis.
       </p>
     </div>
 
@@ -927,11 +927,11 @@
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Kepala Sekolah &amp; Yayasan</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Kedisiplinan terpantau transparan dan akurat. Citra sekolah meningkat pesat sebagai lembaga pendidikan digital modern yang hemat anggaran.
+            Kedisiplinan terpantau transparan dan akurat tanpa beban biaya langganan bulanan.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-sky-700'>
-          Kredibilitas &amp; Hemat Anggaran
+          Transparan &amp; Efisien
         </div>
       </div>
 
@@ -943,11 +943,11 @@
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Guru &amp; Wali Kelas</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Bebas dari beban memanggil absen dan mencatat kertas setiap hari. Cukup pantau status rombel via smartphone dan fokus penuh pada proses mengajar.
+            Bebas dari beban memanggil absen dan mencatat kertas setiap hari. Cukup pantau status rombel via smartphone dan fokus pada proses mengajar.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-emerald-700'>
-          Bebas Stres Administrasi
+          Administrasi Lebih Ringan
         </div>
       </div>
 
@@ -959,11 +959,11 @@
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Orang Tua / Wali Murid</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Merasa tenang dan nyaman karena mendapat konfirmasi WhatsApp otomatis saat putra-putrinya telah tiba di dalam lingkungan kelas.
+            Merasa tenang karena mendapat konfirmasi WhatsApp otomatis saat putra-putrinya telah hadir di kelas.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-teal-700'>
-          Ketenangan Hati Setiap Pagi
+          Ketenangan Orang Tua
         </div>
       </div>
 
@@ -975,11 +975,11 @@
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Peserta Didik</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Pengalaman presensi modern yang cepat dan menyenangkan dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.
+            Pengalaman presensi yang tertib dan praktis dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-purple-700'>
-          Disiplin Positif &amp; Menyenangkan
+          Praktis &amp; Ramah Siswa
         </div>
       </div>
 
@@ -1077,7 +1077,7 @@
               <div class='flex flex-wrap items-center justify-center sm:justify-start gap-3 mt-1.5 text-xs text-slate-600'>
                 <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Bebas Biaya Bulanan</span>
                 <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Server Lokal Mandiri</span>
-                <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Bergaransi &amp; Teruji</span>
+                <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Lisensi Komputer Sekolah</span>
               </div>
             </div>
           </div>
@@ -1300,7 +1300,7 @@
 
     <div class='border-t border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3'>
       <div>
-        &#169; 2026 <b>SISKEDIK by WanDrone APP</b>. Hak Cipta Dilindungi.
+        &#169; 2026 <b>SISKEDIK by WanDrone APP</b>.
       </div>
       <div class='flex items-center gap-3'>
         <a class='hover:text-slate-400' href='https://wandroneplg.blogspot.com' target='_blank'>WanDrone Official</a>

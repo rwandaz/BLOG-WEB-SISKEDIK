@@ -353,14 +353,14 @@ def generate_body(is_xml=False):
     
     <div class='text-center max-w-3xl mx-auto mb-16'>
       <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-100 text-sky-800 text-xs font-mono uppercase tracking-wider mb-3'>
-        <i class='fa-solid fa-wand-magic-sparkles'></i>
-        <span>Solusi Cerdas SISKEDIK</span>
+        <i class='fa-solid fa-layer-group'></i>
+        <span>Fitur Utama SISKEDIK</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Bagaimana SISKEDIK Mengubah Suasana Sekolah Menjadi Nyaman &amp; Modern
+        Alur Kerja &amp; Kemudahan Fitur SISKEDIK
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        Setiap fitur dirancang khusus untuk memecahkan beban harian sekolah dengan teknologi yang ringan, bersahabat, dan dapat diandalkan.
+        Setiap fitur dirancang untuk mempermudah presensi harian sekolah dengan sistem yang praktis dan mandiri.
       </p>
     </div>
 
@@ -381,7 +381,7 @@ def generate_body(is_xml=False):
               <div class='w-20 h-20 rounded-2xl border-2 border-emerald-400 bg-slate-800/80 flex items-center justify-center relative mb-2 shadow-lg shadow-emerald-500/20'>
                 <i class='fa-solid fa-user text-3xl text-slate-300'></i>
                 <span class='absolute -bottom-2.5 bg-emerald-600 text-white text-[9px] font-mono font-bold px-2 py-0.5 rounded shadow'>
-                  Akurasi 99.4%
+                  Presensi Cepat
                 </span>
               </div>
               <div class='font-heading font-bold text-sm text-white mt-1'>Ahmad Fauzi</div>
@@ -615,14 +615,14 @@ def generate_body(is_xml=False):
     
     <div class='text-center max-w-3xl mx-auto mb-16'>
       <div class='inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-mono uppercase tracking-wider mb-3'>
-        <i class='fa-solid fa-sun'></i>
-        <span>Kisah Pagi Penuh Senyuman</span>
+        <i class='fa-solid fa-clock'></i>
+        <span>Alur Pagi di Sekolah</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Dari Langkah Siswa di Kelas Hingga Senyuman Orang Tua di Rumah
+        Dari Kehadiran Siswa di Kelas Hingga Notifikasi ke Orang Tua
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        Lihat bagaimana rutinitas pagi di sekolah Anda berubah menjadi momen yang tenang, tertib, dan membahagiakan.
+        Alur terpadu yang menghubungkan kehadiran di kelas dengan informasi orang tua secara tertib dan efisien.
       </p>
     </div>
 
@@ -657,13 +657,13 @@ def generate_body(is_xml=False):
             </span>
             <span class='text-[10px] font-mono text-sky-600 font-bold'>+1 Detik</span>
           </div>
-          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Sapaan Ramah Suara</h4>
+          <h4 class='font-heading font-bold text-sm text-slate-900 mb-1.5'>Sapaan Suara</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Speaker kelas menyapa hangat menyebut nama siswa. Siswa tersenyum senang dan termotivasi belajar.
+            Speaker kelas memutar sapaan audio nama siswa sebagai tanda kehadiran telah tercatat.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200 text-[10px] font-semibold text-sky-700'>
-          <i class='fa-solid fa-volume-high mr-1'></i> Anak Merasa Dihargai
+          <i class='fa-solid fa-volume-high mr-1'></i> Konfirmasi Suara
         </div>
       </div>
 
@@ -835,10 +835,10 @@ def generate_body(is_xml=False):
         <span>Dampak Nyata</span>
       </div>
       <h2 class='font-heading text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-4'>
-        Kebahagiaan dan Kemudahan untuk Seluruh Warga Sekolah
+        Kemudahan untuk Setiap Pihak di Sekolah
       </h2>
       <p class='text-slate-600 text-sm sm:text-base leading-relaxed'>
-        SISKEDIK dirancang bukan hanya sebagai perangkat lunak, melainkan sebagai jembatan kenyamanan antara sekolah, guru, orang tua, dan murid.
+        SISKEDIK membantu menyelaraskan kebutuhan pihak sekolah, guru, orang tua, dan murid secara praktis.
       </p>
     </div>
 
@@ -852,11 +852,11 @@ def generate_body(is_xml=False):
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Kepala Sekolah &amp; Yayasan</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Kedisiplinan terpantau transparan dan akurat. Citra sekolah meningkat pesat sebagai lembaga pendidikan digital modern yang hemat anggaran.
+            Kedisiplinan terpantau transparan dan akurat tanpa beban biaya langganan bulanan.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-sky-700'>
-          Kredibilitas &amp; Hemat Anggaran
+          Transparan &amp; Efisien
         </div>
       </div>
 
@@ -868,11 +868,11 @@ def generate_body(is_xml=False):
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Guru &amp; Wali Kelas</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Bebas dari beban memanggil absen dan mencatat kertas setiap hari. Cukup pantau status rombel via smartphone dan fokus penuh pada proses mengajar.
+            Bebas dari beban memanggil absen dan mencatat kertas setiap hari. Cukup pantau status rombel via smartphone dan fokus pada proses mengajar.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-emerald-700'>
-          Bebas Stres Administrasi
+          Administrasi Lebih Ringan
         </div>
       </div>
 
@@ -884,11 +884,11 @@ def generate_body(is_xml=False):
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Orang Tua / Wali Murid</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Merasa tenang dan nyaman karena mendapat konfirmasi WhatsApp otomatis saat putra-putrinya telah tiba di dalam lingkungan kelas.
+            Merasa tenang karena mendapat konfirmasi WhatsApp otomatis saat putra-putrinya telah hadir di kelas.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-teal-700'>
-          Ketenangan Hati Setiap Pagi
+          Ketenangan Orang Tua
         </div>
       </div>
 
@@ -900,11 +900,11 @@ def generate_body(is_xml=False):
           </div>
           <h4 class='font-heading font-bold text-base text-slate-900 mb-2'>Peserta Didik</h4>
           <p class='text-xs text-slate-600 leading-relaxed'>
-            Pengalaman presensi modern yang cepat dan menyenangkan dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.
+            Pengalaman presensi yang tertib dan praktis dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.
           </p>
         </div>
         <div class='pt-3 mt-4 border-t border-slate-200/80 text-[11px] font-semibold text-purple-700'>
-          Disiplin Positif &amp; Menyenangkan
+          Praktis &amp; Ramah Siswa
         </div>
       </div>
 
@@ -1002,7 +1002,7 @@ def generate_body(is_xml=False):
               <div class='flex flex-wrap items-center justify-center sm:justify-start gap-3 mt-1.5 text-xs text-slate-600'>
                 <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Bebas Biaya Bulanan</span>
                 <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Server Lokal Mandiri</span>
-                <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Bergaransi &amp; Teruji</span>
+                <span class='inline-flex items-center gap-1'><i class='fa-solid fa-check text-emerald-500'></i> Lisensi Komputer Sekolah</span>
               </div>
             </div>
           </div>
@@ -1225,7 +1225,7 @@ def generate_body(is_xml=False):
 
     <div class='border-t border-slate-800 pt-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 gap-3'>
       <div>
-        &#169; 2026 <b>SISKEDIK by WanDrone APP</b>. Hak Cipta Dilindungi.
+        &#169; 2026 <b>SISKEDIK by WanDrone APP</b>.
       </div>
       <div class='flex items-center gap-3'>
         <a class='hover:text-slate-400' href='{REF_BLOG_URL}' target='_blank'>WanDrone Official</a>
@@ -1866,9 +1866,9 @@ add_bullet("Jeratan Biaya Bulanan & Alat Macet: Mesin fingerprint sering error m
 # Section 3: Fitur Utama
 add_heading_1("3. Solusi & Fitur Unggulan Sistem")
 
-add_heading_2("3.1. Presensi Wajah AI & Sapaan Audio Ramah")
-add_bullet("Deteksi biometrik wajah berkecepatan tinggi (< 1 detik) dengan akurasi 99,4% secara 100% offline.")
-add_bullet("Umpan balik audio bersuara menyebutkan nama siswa secara personal saat kehadiran tercatat.")
+add_heading_2("3.1. Presensi Wajah AI & Sapaan Audio")
+add_bullet("Deteksi biometrik wajah langsung melalui webcam portal kelas secara 100% offline.")
+add_bullet("Umpan balik audio bersuara menyebutkan nama siswa saat kehadiran tercatat.")
 add_bullet("Operasional langsung di ruang kelas melalui Portal Kelas tanpa sentuhan fisik (higienis).")
 
 add_heading_2("3.2. WhatsApp Gateway Terpadu & Antrean Aman")
@@ -1892,14 +1892,14 @@ add_heading_2("3.6. Server Mandiri 100% Offline & Kedaulatan Data")
 add_bullet("Database SQLite lokal berkecepatan tinggi tanpa transmisi data ke server pihak ketiga.")
 add_bullet("Pencadangan arsip ZIP mandiri dan sistem lisensi resmi terikat perangkat keras (Hardware ID).")
 
-# Section 4: Kisah Pagi
-add_heading_1("4. Alur Kisah Pagi di Sekolah (Storyline Workflow)")
-add_paragraph("Alur harian SISKEDIK dirancang mengalir penuh kepastian:")
+# Section 4: Alur Pagi
+add_heading_1("4. Alur Pagi di Sekolah (Workflow)")
+add_paragraph("Alur harian SISKEDIK beroperasi secara terpadu:")
 add_bullet("Pukul 06:45 WIB: Siswa tiba di ruang kelas dan berdiri sejenak di depan kamera portal kelas.")
-add_bullet("Pukul 06:45:01 WIB: Speaker kelas menyapa hangat: 'Selamat pagi Ahmad Fauzi! Kehadiran tercatat.' Siswa merasa senang dan dihargai.")
-add_bullet("Pukul 06:45:03 WIB: Ponsel ibu di rumah/kantor bergetar menerima notifikasi WhatsApp resmi: 'Alhamdulillah, Ahmad telah tiba di kelas tepat waktu.' Hati orang tua tenang.")
+add_bullet("Pukul 06:45:01 WIB: Speaker kelas menyapa: 'Selamat pagi Ahmad Fauzi! Kehadiran tercatat.'")
+add_bullet("Pukul 06:45:03 WIB: Ponsel orang tua menerima notifikasi WhatsApp resmi: 'Ahmad telah hadir di kelas pukul 06:45 WIB.'")
 add_bullet("Pukul 07:00 WIB: Guru membuka peramban ponsel, melihat seluruh siswa telah hadir lengkap tanpa lembaran kertas, dan langsung memulai pembelajaran.")
-add_bullet("Akhir Semester: Matriks kalender kehadiran terakumulasi 100% otomatis dan langsung dicetak ber-kop resmi tanpa lembur.")
+add_bullet("Akhir Semester: Matriks kalender kehadiran terakumulasi otomatis dan langsung dicetak ber-kop resmi tanpa lembur.")
 
 # Section 5: Perbandingan
 add_heading_1("5. Perbandingan Nyata Sebelum vs Sesudah SISKEDIK")
@@ -1928,10 +1928,10 @@ doc.add_paragraph().paragraph_format.space_after = Pt(6)
 
 # Section 6: Manfaat 4 Pilar
 add_heading_1("6. Manfaat Nyata untuk 4 Pilar Sekolah")
-add_bullet("Bagi Kepala Sekolah & Yayasan: Kedisiplinan terpantau transparan, citra sekolah digital meningkat, dan hemat anggaran operasional jangka panjang.")
+add_bullet("Bagi Kepala Sekolah & Yayasan: Kedisiplinan terpantau transparan dan akurat tanpa beban biaya langganan bulanan.")
 add_bullet("Bagi Guru & Wali Kelas: Bebas dari beban administratif mencatat dan menghitung rekap bulanan; pemantauan rombel praktis via smartphone.")
-add_bullet("Bagi Orang Tua / Wali Murid: Ketenangan batin karena mendapat konfirmasi WhatsApp otomatis waktu kedatangan dan kepulangan anak.")
-add_bullet("Bagi Peserta Didik: Pengalaman presensi modern yang menyenangkan dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.")
+add_bullet("Bagi Orang Tua / Wali Murid: Ketenangan karena mendapat konfirmasi WhatsApp otomatis waktu kehadiran anak.")
+add_bullet("Bagi Peserta Didik: Pengalaman presensi yang tertib dan praktis dengan sapaan audio nama sendiri, serta portal mandiri cek kehadiran via NISN.")
 
 # Section 7: Spesifikasi Teknis
 add_heading_1("7. Spesifikasi Teknis")

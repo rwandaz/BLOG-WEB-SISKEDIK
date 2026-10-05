@@ -542,9 +542,9 @@ def generate_body(is_xml=False):
             </div>
             <span class='text-[10px] font-mono font-bold text-emerald-600 bg-emerald-50 px-2 py-1 rounded-md border border-emerald-100'>Presensi Harian</span>
           </div>
-          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Scan Kilat &amp; Audio</h3>
+          <h3 class='font-heading font-bold text-base text-slate-900 mb-2'>Scan Kilat di Kelas</h3>
           <p class='text-xs text-slate-600 leading-relaxed mb-3'>
-            Saat siswa lewat di depan kamera gerbang atau kelas, sistem memverifikasi wajah kurang dari 1 detik dan memutar sapaan audio konfirmasi otomatis.
+            Saat siswa melakukan presensi di kelas melalui Portal Kelas, sistem memverifikasi wajah kurang dari 1 detik dan memutar sapaan audio konfirmasi otomatis.
           </p>
         </div>
         <div class='pt-3 border-t border-slate-100 text-[11px] text-emerald-700 font-semibold flex items-center gap-1.5'>
@@ -611,15 +611,15 @@ def generate_body(is_xml=False):
       </a>
     </div>
 
-    <!-- SIMULASI ALUR NYATA: DARI GERBANG HINGGA HP ORANG TUA -->
+    <!-- SIMULASI ALUR NYATA: DARI KELAS HINGGA HP ORANG TUA -->
     <div class='mt-16 pt-12 border-t border-slate-200'>
       <div class='text-center max-w-2xl mx-auto mb-10'>
         <span class='text-xs font-mono uppercase tracking-wider font-bold text-sky-600'>Simulasi Nyata di Sekolah</span>
         <h3 class='font-heading text-xl sm:text-3xl font-extrabold text-slate-900 tracking-tight mb-2'>
-          Contoh Skenario: Dari Gerbang Hingga HP Orang Tua
+          Contoh Skenario: Dari Presensi di Kelas Hingga HP Orang Tua
         </h3>
         <p class='text-xs sm:text-sm text-slate-600 leading-relaxed'>
-          Lihat bagaimana sistem bekerja otomatis saat siswa tiba di sekolah pada pagi hari.
+          Lihat bagaimana sistem bekerja otomatis saat siswa melakukan presensi di kelas pada pagi hari.
         </p>
       </div>
 
@@ -630,7 +630,7 @@ def generate_body(is_xml=False):
           <div>
             <div class='flex items-center justify-between mb-3.5'>
               <span class='px-2.5 py-1 rounded-full bg-sky-100 text-sky-800 text-[11px] font-bold'>
-                1. Siswa Scan di Kamera
+                1. Siswa Presensi via Portal Kelas
               </span>
               <span class='text-[11px] font-mono text-slate-400'>06:45:12 WIB</span>
             </div>
@@ -638,8 +638,8 @@ def generate_body(is_xml=False):
             <!-- Kamera Scanner Mockup -->
             <div class='rounded-xl bg-slate-900 p-3 mb-3.5 text-white relative overflow-hidden'>
               <div class='flex items-center justify-between pb-2 border-b border-slate-800 text-[10px] text-slate-400 font-mono'>
-                <span><i class='fa-solid fa-video text-emerald-400 mr-1'></i> Kamera Gerbang 01</span>
-                <span class='text-emerald-400'>LIVE 30 FPS</span>
+                <span><i class='fa-solid fa-chalkboard-user text-emerald-400 mr-1'></i> Portal Kelas VIII-A</span>
+                <span class='text-emerald-400'>AKTIF</span>
               </div>
               <div class='py-4 flex flex-col items-center justify-center text-center'>
                 <div class='w-20 h-20 rounded-xl border-2 border-emerald-400 bg-slate-800 flex items-center justify-center relative mb-2 shadow-lg shadow-emerald-500/20'>
@@ -857,7 +857,7 @@ def generate_body(is_xml=False):
             <ul class='space-y-3.5 text-xs text-slate-700'>
               <li class='flex items-start gap-2.5'>
                 <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
-                <span><b>Presensi Tanpa Sentuh (&lt; 1 Detik):</b> Cukup menatap kamera. Cepat, higienis, anti titip absen, dan antrean gerbang tertib.</span>
+                <span><b>Presensi Cepat di Kelas (&lt; 1 Detik):</b> Siswa cukup menatap kamera di kelas melalui Portal Kelas. Cepat, higienis, anti titip absen, dan suasana kelas tertib kondusif.</span>
               </li>
               <li class='flex items-start gap-2.5'>
                 <i class='fa-solid fa-check-circle text-emerald-600 text-sm mt-0.5 shrink-0'></i>
@@ -2160,7 +2160,7 @@ add_bullet("Algoritma AI mengekstrak ciri biometrik wajah menjadi representasi e
 add_bullet("Proses pendaftaran hanya memakan waktu 3–5 detik per siswa dan tersimpan secara offline.")
 
 add_heading_2("Tahap 3: Presensi Harian Kilat & Audio Konfirmasi")
-add_bullet("Siswa cukup berdiri sejenak di depan kamera presensi saat memasuki gerbang atau kelas.")
+add_bullet("Siswa melakukan presensi langsung di ruang kelas masing-masing melalui Portal Kelas yang terhubung ke jaringan lokal sekolah.")
 add_bullet("Wajah teridentifikasi secara instan (< 1 detik) tanpa memerlukan sentuhan fisik (touchless).")
 add_bullet("Sistem memutar audio sapaan ramah otomatis menyebutkan nama siswa dan mengonfirmasi waktu hadir.")
 
@@ -2178,9 +2178,9 @@ doc.add_paragraph().paragraph_format.space_after = Pt(4)
 
 # Section 3.2: Simulasi Alur Nyata
 add_heading_2("3.2. Simulasi Alur Nyata di Sekolah (Contoh Skenario Pagi)")
-add_paragraph("Untuk memberikan gambaran nyata operasional sistem, berikut skenario saat siswa tiba di sekolah:")
+add_paragraph("Untuk memberikan gambaran nyata operasional sistem, berikut skenario saat siswa melakukan presensi di kelas:")
 
-add_bullet("Siswa (misal: Ahmad Fauzi, Kelas VIII-A) berdiri di depan kamera webcam pada pukul 06.45 WIB. Wajah langsung teridentifikasi dalam waktu kurang dari 1 detik dengan akurasi 99,4%. Speaker komputer secara otomatis menyapa: 'Selamat pagi Ahmad Fauzi, kehadiran Anda telah tercatat'.", "Langkah 1 (Scan di Kamera): ")
+add_bullet("Siswa (misal: Ahmad Fauzi, Kelas VIII-A) melakukan presensi langsung di ruang kelas melalui Portal Kelas di depan kamera perangkat kelas pada pukul 06.45 WIB. Wajah langsung teridentifikasi dalam waktu kurang dari 1 detik dengan akurasi 99,4%. Perangkat kelas secara otomatis memutar sapaan audio: 'Selamat pagi Ahmad Fauzi, kehadiran Anda telah tercatat'.", "Langkah 1 (Presensi di Portal Kelas): ")
 
 add_bullet("WhatsApp Gateway sekolah secara otomatis mengirimkan notifikasi ke nomor ponsel orang tua siswa secara instan:", "Langkah 2 (Notifikasi WhatsApp ke Wali): ")
 

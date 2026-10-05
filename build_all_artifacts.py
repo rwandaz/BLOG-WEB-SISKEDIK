@@ -15,7 +15,6 @@ print("[*] Loading optimized screenshots and converting to base64...")
 b64_imgs = {}
 files_map = {
     "dashboard": "02_dashboard_statistik.webp",
-    "storyboard": "siskedik_storyboard.webp",
     "ghibli_1": "ghibli_panel_1.webp",
     "ghibli_2": "ghibli_panel_2.webp",
     "ghibli_3": "ghibli_panel_3.webp",
@@ -631,14 +630,7 @@ def generate_body(is_xml=False):
       </p>
     </div>
 
-    <!-- Storyboard Illustration Visual Card -->
-    <div class='mb-14 max-w-4xl mx-auto'>
-      <div class='rounded-3xl p-2.5 sm:p-3 bg-white border border-slate-200 shadow-xl overflow-hidden group hover:border-sky-300 transition-all'>
-        <img alt='Storyboard Alur Harian Aplikasi SISKEDIK' class='w-full h-auto rounded-2xl shadow-sm' src='{get_img("storyboard", "siskedik_storyboard.webp")}'/>
-      </div>
-    </div>
-
-    <!-- 4-Step Ghibli Illustrated Storyboard Grid -->
+    <!-- 4-Step Ghibli Illustrated Storyboard Grid (Tanpa Gambar Dobel) -->
     <div class='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6'>
       
       <!-- Step 1: Presensi HP di Tripod -->
